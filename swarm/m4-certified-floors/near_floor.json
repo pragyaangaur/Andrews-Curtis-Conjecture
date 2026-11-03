@@ -1,0 +1,32 @@
+[
+ {
+  "id": "ac-01635",
+  "best_known_length": 8,
+  "certified_floor": 7,
+  "proven_optimal_claimed": "yes"
+ },
+ {
+  "id": "ac-08491",
+  "best_known_length": 8,
+  "certified_floor": 6,
+  "proven_optimal_claimed": "yes"
+ },
+ {
+  "id": "ac-00343",
+  "best_known_length": 15,
+  "certified_floor": 12,
+  "proven_optimal_claimed": "no"
+ },
+ {
+  "id": "ac-00742",
+  "best_known_length": 10,
+  "certified_floor": 7,
+  "proven_optimal_claimed": "yes"
+ },
+ {
+  "id": "ac-09846",
+  "best_known_length": 14,
+  "certified_floor": 11,
+  "proven_optimal_claimed": "no"
+ }
+]
