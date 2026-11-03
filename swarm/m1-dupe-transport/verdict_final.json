@@ -1,0 +1,313 @@
+{
+  "accepted": true,
+  "results": [
+    {
+      "certificate_hash": "sha256:4c3113d7f38b5cbac50e7aa9ff5cda29fdbb2b4dca52b18456a1456f52a115d1",
+      "challenge_id": "ac-00286",
+      "length": 163,
+      "ok": true,
+      "work": 2192
+    },
+    {
+      "certificate_hash": "sha256:4713b2bde147efc466db900ddb339300cf0e11f2b00d3943aa764b4cb010468a",
+      "challenge_id": "ac-00513",
+      "length": 196,
+      "ok": true,
+      "work": 2688
+    },
+    {
+      "certificate_hash": "sha256:82656f7102d293569500b230f9551b5149acd649b71d1c253b2c79074e3daf3d",
+      "challenge_id": "ac-00766",
+      "length": 984,
+      "ok": true,
+      "work": 16370
+    },
+    {
+      "certificate_hash": "sha256:c57de1da91e41ebe2d06a102d2189f101e264c2af203484b86978d54dd975391",
+      "challenge_id": "ac-00828",
+      "length": 193,
+      "ok": true,
+      "work": 2640
+    },
+    {
+      "certificate_hash": "sha256:865da7f0a3877c73a249a0bd6c77f82cec91801512eaa1e4e5c5fe4007eb2b02",
+      "challenge_id": "ac-00974",
+      "length": 118,
+      "ok": true,
+      "work": 1579
+    },
+    {
+      "certificate_hash": "sha256:9c0028f990b4bac3339d30e8a278454a016559b33baac190b54c929cd1b687a3",
+      "challenge_id": "ac-03246",
+      "length": 379,
+      "ok": true,
+      "work": 5731
+    },
+    {
+      "certificate_hash": "sha256:6e822759bc1524b2e836c66b1a56bf5fb4e89cadbd59bda137d9c5083624b4af",
+      "challenge_id": "ac-03254",
+      "length": 606,
+      "ok": true,
+      "work": 10052
+    },
+    {
+      "certificate_hash": "sha256:1e638bdae11dccc48c8353caf87b5efd25ac52e33f57603587be4b35bcb874f9",
+      "challenge_id": "ac-03364",
+      "length": 926,
+      "ok": true,
+      "work": 15116
+    },
+    {
+      "certificate_hash": "sha256:11694aa34d55f3e5676aea9b407fcf77879e3f0e443ce133b393d3df7820901e",
+      "challenge_id": "ac-03402",
+      "length": 640,
+      "ok": true,
+      "work": 10370
+    },
+    {
+      "certificate_hash": "sha256:93a9ec65c6912990d9e5acf32fcf5b8765e0002cae3a5da9551e5b806ca16f74",
+      "challenge_id": "ac-03696",
+      "length": 101,
+      "ok": true,
+      "work": 1412
+    },
+    {
+      "certificate_hash": "sha256:910d44f95ef7d9c833f4d84ca1c362aa3ce44b1a5f1e15269d6751108b7f82e8",
+      "challenge_id": "ac-03853",
+      "length": 105,
+      "ok": true,
+      "work": 1484
+    },
+    {
+      "certificate_hash": "sha256:e43170a3d403acbc4416536a7ce28eb142ab3b274a78727f7c4beac32a1c72a4",
+      "challenge_id": "ac-03919",
+      "length": 174,
+      "ok": true,
+      "work": 2370
+    },
+    {
+      "certificate_hash": "sha256:8b42fe69314e4fad1da098f58cae8a8cb48cad0c45fc94dade8dbb847bfc2f39",
+      "challenge_id": "ac-04121",
+      "length": 119,
+      "ok": true,
+      "work": 1680
+    },
+    {
+      "certificate_hash": "sha256:03fc1c39a923c240655ff850ed0b96b402f4d421a624d3649da390556b2a78b7",
+      "challenge_id": "ac-04193",
+      "length": 102,
+      "ok": true,
+      "work": 1422
+    },
+    {
+      "certificate_hash": "sha256:569ccdb0fee03b768df148df99027d6c05dbade7dd73c4a36785bbc9b00e8ecb",
+      "challenge_id": "ac-04276",
+      "length": 654,
+      "ok": true,
+      "work": 11077
+    },
+    {
+      "certificate_hash": "sha256:abc4d430bae950aefc704025eca6b754e5afb7a9c03d5b706b3f1a5e6cd09a45",
+      "challenge_id": "ac-04282",
+      "length": 216,
+      "ok": true,
+      "work": 3016
+    },
+    {
+      "certificate_hash": "sha256:5e755e9b4984944c7d35762505328344bb963b6c011dd936294e8ad3f86c7534",
+      "challenge_id": "ac-04308",
+      "length": 85,
+      "ok": true,
+      "work": 1087
+    },
+    {
+      "certificate_hash": "sha256:ff3da1343bb26a81ad5bf344a426a93673c29260053750329b3464983be0a790",
+      "challenge_id": "ac-04353",
+      "length": 353,
+      "ok": true,
+      "work": 5671
+    },
+    {
+      "certificate_hash": "sha256:233bfa003eea868ddd1d5a94a29d708d66efbf3db3403c99e749b21765dc8f2d",
+      "challenge_id": "ac-04416",
+      "length": 176,
+      "ok": true,
+      "work": 2402
+    },
+    {
+      "certificate_hash": "sha256:afd04ee5c370e6c9d49961b6457b64f0ca58e2d0e76b5ba3d3c016c26f7ef0e1",
+      "challenge_id": "ac-04769",
+      "length": 857,
+      "ok": true,
+      "work": 14015
+    },
+    {
+      "certificate_hash": "sha256:6535ff00f38dc7e65d7b3036de7e4d07f824ec5595ac813deef7488bc219fc5d",
+      "challenge_id": "ac-05406",
+      "length": 174,
+      "ok": true,
+      "work": 2353
+    },
+    {
+      "certificate_hash": "sha256:ac3699b17f3fa149082861a580b43c2e30e42bb2ec0f869e376d2f72204749c7",
+      "challenge_id": "ac-05613",
+      "length": 375,
+      "ok": true,
+      "work": 5877
+    },
+    {
+      "certificate_hash": "sha256:3bf70788d7e41b2929f74b0b8c7b0545d651a631187e375a8d7fa5877ecffc45",
+      "challenge_id": "ac-06236",
+      "length": 397,
+      "ok": true,
+      "work": 6100
+    },
+    {
+      "certificate_hash": "sha256:fefda4aa226918dba29eebe9e1cbc6e52538f80612e7acc438df1e80d74d271f",
+      "challenge_id": "ac-06818",
+      "length": 369,
+      "ok": true,
+      "work": 5755
+    },
+    {
+      "certificate_hash": "sha256:34e8f631cd128607c0dea52e33ac48ee016da8d97c9318f42b3ce34562e28194",
+      "challenge_id": "ac-06903",
+      "length": 381,
+      "ok": true,
+      "work": 5801
+    },
+    {
+      "certificate_hash": "sha256:878581193ecb1330b1ff3cc821d93a7fc40ecd5de05619bf698447a07f63e7c5",
+      "challenge_id": "ac-06975",
+      "length": 582,
+      "ok": true,
+      "work": 9836
+    },
+    {
+      "certificate_hash": "sha256:db3206eb458e45f831d73dc30e0a91b66b5a83f8f22c9baedef4f55f77e1d905",
+      "challenge_id": "ac-07031",
+      "length": 209,
+      "ok": true,
+      "work": 2903
+    },
+    {
+      "certificate_hash": "sha256:9689ea4456aa83eeccd1e1cae3c9242918dd612c0acc693c583460d92e0e0de3",
+      "challenge_id": "ac-07068",
+      "length": 146,
+      "ok": true,
+      "work": 2098
+    },
+    {
+      "certificate_hash": "sha256:25b22dbf36b9b1998577b9d69f71c2609200e9a3a7c757d0485990d19007b033",
+      "challenge_id": "ac-07091",
+      "length": 144,
+      "ok": true,
+      "work": 2066
+    },
+    {
+      "certificate_hash": "sha256:6891a11beec001e4ff991f3c7d8d9c210739da669697fd77aa955018f9de09d0",
+      "challenge_id": "ac-07215",
+      "length": 724,
+      "ok": true,
+      "work": 11225
+    },
+    {
+      "certificate_hash": "sha256:9eaa9632cc5c27f86af55f26f65b61e7f8d2c1e3ab7cfb39eba33379a5486450",
+      "challenge_id": "ac-08275",
+      "length": 587,
+      "ok": true,
+      "work": 9751
+    },
+    {
+      "certificate_hash": "sha256:a6e159406c74379284b57d902052d4252cf4cad87e2ff6d7ce5f53365bdeec7c",
+      "challenge_id": "ac-08323",
+      "length": 167,
+      "ok": true,
+      "work": 2270
+    },
+    {
+      "certificate_hash": "sha256:2efda56fbd779bdb274d183cff9c0ccf6ad3e9fa1735cb0211aa832fdbeef515",
+      "challenge_id": "ac-08364",
+      "length": 1293,
+      "ok": true,
+      "work": 23591
+    },
+    {
+      "certificate_hash": "sha256:ce76297b6626e8a1f7a0b33be120af5b832fe08c3cda3ed191d2467e1365c60e",
+      "challenge_id": "ac-08581",
+      "length": 577,
+      "ok": true,
+      "work": 9596
+    },
+    {
+      "certificate_hash": "sha256:0c1258835d8582909ba1c6ada722b8a06b31fe594170a1f39dde558f1cc132b1",
+      "challenge_id": "ac-08651",
+      "length": 185,
+      "ok": true,
+      "work": 2516
+    },
+    {
+      "certificate_hash": "sha256:53745a675670b10d79339d3df4668f92ab4a8540a843a580fb94384f4e2f8dcb",
+      "challenge_id": "ac-09070",
+      "length": 166,
+      "ok": true,
+      "work": 2237
+    },
+    {
+      "certificate_hash": "sha256:fec79a7def1319b634d4163acc2ce0224ee088b9e799fd7f7ec4db62d0d7fadc",
+      "challenge_id": "ac-09177",
+      "length": 776,
+      "ok": true,
+      "work": 13371
+    },
+    {
+      "certificate_hash": "sha256:ef8e5b3cbf903ab6aa469211955147259223818847bb48361d5dd44a7cf68693",
+      "challenge_id": "ac-09327",
+      "length": 190,
+      "ok": true,
+      "work": 2594
+    },
+    {
+      "certificate_hash": "sha256:aaad4587df87a8e7fec438555ecd7481934e9844fae32e6e39466fbc465f2c76",
+      "challenge_id": "ac-09717",
+      "length": 187,
+      "ok": true,
+      "work": 2546
+    },
+    {
+      "certificate_hash": "sha256:02b89dea6f2731bfd2211c05e9f715ea3b2b8842c345509b7097368aaa86d6c0",
+      "challenge_id": "ac-09776",
+      "length": 70,
+      "ok": true,
+      "work": 947
+    },
+    {
+      "certificate_hash": "sha256:5f50773c1e33150247329330a1f135ba2b490b690a9c148fd5c3cbbba797ea0e",
+      "challenge_id": "ac-09835",
+      "length": 624,
+      "ok": true,
+      "work": 15134
+    },
+    {
+      "certificate_hash": "sha256:57f6e47edc2739727b282d23782c178dbf936830e0cc471f2fec6f7ff60d3af0",
+      "challenge_id": "ac-09883",
+      "length": 762,
+      "ok": true,
+      "work": 18508
+    },
+    {
+      "certificate_hash": "sha256:6d993274ac1b577bc75fca06e6e2db152d09e764e73f3ef7802f6282cee5f27c",
+      "challenge_id": "ac-09910",
+      "length": 90,
+      "ok": true,
+      "work": 1269
+    },
+    {
+      "certificate_hash": "sha256:28ae6b34ee3d79970000e648c5472c5b408f6fdfbfd180f99e8467e145bc2551",
+      "challenge_id": "ac-10095",
+      "length": 473,
+      "ok": true,
+      "work": 7064
+    }
+  ]
+}
