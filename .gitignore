@@ -1,0 +1,32 @@
+# prompts and private notes
+OMOS_PROMPT*.md
+AGENTS.md
+HANDOFF.md
+attachments/
+
+# official repository, cloned separately
+upstream/
+
+# build artefacts
+.scratch/
+acc/engine
+acc/engine2
+acc/engine_big
+acc/engine_fixed
+*.bin
+*.olean
+__pycache__/
+*.tmp
+.DS_Store
+paper/*.aux
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.out
+
+# per-run raw search output (thousands of long lines, regenerable)
+runs/*.out
+results/*.out
+
+# swarm scratch
+.ultramath/
