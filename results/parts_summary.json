@@ -1,0 +1,48 @@
+{
+ "parts": [
+  {
+   "path": "submission/ac/part-01.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/stable/part-01.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/ac/part-02.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/stable/part-02.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/ac/part-03.txt",
+   "exit": 0,
+   "lines": 354,
+   "ok": 354
+  },
+  {
+   "path": "submission/stable/part-03.txt",
+   "exit": 0,
+   "lines": 354,
+   "ok": 354
+  }
+ ],
+ "accepted": 1354,
+ "proved": 32,
+ "lengths": {
+  "min": 8,
+  "max": 1498,
+  "median": 416
+ },
+ "total_moves": 663718
+}
