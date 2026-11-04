@@ -1,0 +1,46 @@
+{
+ "sample": "/workspace/nucleus/work/projects/p-412f6dd3641848eaad4bbd59bf746fae/repo/.ultramath/smw10xhmu/m1/bench/sample200.txt",
+ "population": "runs/unsolved.in",
+ "n_sample": 200,
+ "n_pool": 8758,
+ "missing_from_data": [],
+ "mean_pool": 27.424,
+ "mean_sample": 27.465,
+ "quantiles_pool": {
+  "q0": 13,
+  "q0.1": 20,
+  "q0.25": 24,
+  "q0.5": 28,
+  "q0.75": 31,
+  "q0.9": 34,
+  "q1": 40
+ },
+ "quantiles_sample": {
+  "q0": 13,
+  "q0.1": 21,
+  "q0.25": 24,
+  "q0.5": 29,
+  "q0.75": 31,
+  "q0.9": 33,
+  "q1": 36
+ },
+ "ks_statistic": 0.0477,
+ "ks_pvalue": 0.7551,
+ "bins_pool": {
+  "10-14": 11,
+  "15-19": 858,
+  "20-24": 1642,
+  "25-29": 2735,
+  "30-34": 2909,
+  "35-39": 601,
+  "40-44": 2
+ },
+ "bins_sample": {
+  "10-14": 1,
+  "15-19": 11,
+  "20-24": 45,
+  "25-29": 65,
+  "30-34": 69,
+  "35-39": 9
+ }
+}

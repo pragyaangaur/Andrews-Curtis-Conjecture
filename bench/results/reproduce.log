@@ -1,0 +1,139 @@
+# project root: /workspace/nucleus/work/projects/p-412f6dd3641848eaad4bbd59bf746fae/repo
+# python: Python 3.12.14
+
+## M1 regenerate both id lists
+$ python3 .ultramath/smw10xhmu/m1/bench/run.py ids sample200
+wrote /workspace/nucleus/work/projects/p-412f6dd3641848eaad4bbd59bf746fae/repo/.ultramath/smw10xhmu/m1/bench/sample200.txt (200 ids)
+wrote /workspace/nucleus/work/projects/p-412f6dd3641848eaad4bbd59bf746fae/repo/.ultramath/smw10xhmu/m1/bench/sample200_frozen.csv
+exit=0
+
+$ python3 .ultramath/smw10xhmu/m1/bench/run.py ids train424
+wrote /workspace/nucleus/work/projects/p-412f6dd3641848eaad4bbd59bf746fae/repo/.ultramath/smw10xhmu/m1/bench/train424.txt (424 ids)
+wrote /workspace/nucleus/work/projects/p-412f6dd3641848eaad4bbd59bf746fae/repo/.ultramath/smw10xhmu/m1/bench/train424_frozen.csv
+exit=0
+
+## M2 harness and id list self-test
+$ python3 .ultramath/smw10xhmu/m1/bench/check.py
+root = /workspace/nucleus/work/projects/p-412f6dd3641848eaad4bbd59bf746fae/repo
+
+[1] sample200 reproduces from its recipe
+  ok    regenerated sample equals bench/sample200.txt
+  ok    sample200 has 200 ids
+  ok    sample200 ids are unique
+
+[2] sample200 is a frozen subset of the unsolved scored pool
+  ok    every sample id is in runs/unsolved.in
+  ok    no sample id is solved in runs/best.tsv, so the floor is zero
+  ok    every sample id is in data/scored.in
+  ok    bench/sample200_frozen.csv exists
+  ok    the frozen file records exactly these 200 ids
+  ok    the frozen total relator lengths match the manifest
+  ok    data/scored.in and the manifest agree on the id set
+  ok    data/scored.in and the manifest agree on every relator
+  ok    unsolved and best partition the scored pool
+
+[3] train424 is the published training set
+  ok    bench/train424.txt equals the training json ids
+  ok    train424 has 424 ids
+  ok    data/train.in has the same ids
+  ok    data/train.in relators equal training_424.json
+
+[4] all 424 published paths replay and match the published record
+  ok    424 of 424 published training paths replay
+  ok    published training median length is 26
+  ok    published training min 7, max 159
+
+[5] the official verifier CLI accepts those 424 paths
+  ok    official CLI exit code 0
+  ok    official CLI accepted the file
+  ok    official CLI reports 424 ok
+
+[6] the harness round trip
+  ok    run.py run --method none on sample200 exits 0
+  ok    run.py run --method published on sample200 exits 0
+  ok    three rows from each method
+  ok    control method solves nothing
+  ok    run.py run --method published on train424 exits 0
+  ok    published method solves all 3 training ids
+  ok    a rejected path is recorded as solved 0
+  ok    the rejection is warned about on stderr
+  ok    the run still exits 0
+
+all checks passed
+exit=0
+
+## M3 published training baseline: all 424 published paths through the harness
+$ python3 .ultramath/smw10xhmu/m1/bench/run.py run --method published --ids .ultramath/smw10xhmu/m1/bench/train424.txt --budget 1 --seed 0 --out .ultramath/smw10xhmu/m1/bench/results/baseline.csv --paths .ultramath/smw10xhmu/m1/bench/results/published.tsv
+# method=published kind=baseline budget=1.0s seed=0 ids=424 todo=0 jobs=1
+# nothing to do: every row is already present
+exit=0
+
+## M4 no published path exists for a scored id, so the sample floor is the control
+$ python3 .ultramath/smw10xhmu/m1/bench/run.py run --method none --ids .ultramath/smw10xhmu/m1/bench/sample200.txt --budget 0.2 --seed 20261104 --out .ultramath/smw10xhmu/m1/bench/results/baseline.csv
+# method=none kind=control budget=0.2s seed=20261104 ids=200 todo=0 jobs=1
+# nothing to do: every row is already present
+exit=0
+
+$ python3 .ultramath/smw10xhmu/m1/bench/run.py run --method published --ids .ultramath/smw10xhmu/m1/bench/sample200.txt --budget 0.2 --seed 20261104 --out .ultramath/smw10xhmu/m1/bench/results/baseline.csv
+# method=published kind=baseline budget=0.2s seed=20261104 ids=200 todo=0 jobs=1
+# nothing to do: every row is already present
+exit=0
+
+$ python3 .ultramath/smw10xhmu/m1/bench/run.py run --method none --ids .ultramath/smw10xhmu/m1/bench/train424.txt --budget 0.2 --seed 20261104 --out .ultramath/smw10xhmu/m1/bench/results/baseline.csv
+# method=none kind=control budget=0.2s seed=20261104 ids=424 todo=424 jobs=1
+# ran 424 ids in 1.4s wall
+attempts=424/424 solved=0 rate=0.000 median_len=0 mean_len=0.0 range=[0,0] cpu=0.4s median_cpu=0.001s cpu_per_solved=0.000s
+exit=0
+
+## M5 smoke method on the sample, two workers
+$ python3 .ultramath/smw10xhmu/m1/bench/run.py run --method smoke_greedy --ids .ultramath/smw10xhmu/m1/bench/sample200.txt --budget 0.2 --seed 20261104 --out .ultramath/smw10xhmu/m1/bench/results/smoke.csv --paths .ultramath/smw10xhmu/m1/bench/results/smoke_paths.tsv --jobs 2
+# method=smoke_greedy kind=smoke budget=0.2s seed=20261104 ids=200 todo=0 jobs=2
+# nothing to do: every row is already present
+exit=0
+
+## M6 smoke method on the training set, two workers
+$ python3 .ultramath/smw10xhmu/m1/bench/run.py run --method smoke_greedy --ids .ultramath/smw10xhmu/m1/bench/train424.txt --budget 0.2 --seed 20261104 --out .ultramath/smw10xhmu/m1/bench/results/smoke.csv --paths .ultramath/smw10xhmu/m1/bench/results/smoke_paths.tsv --jobs 2
+# method=smoke_greedy kind=smoke budget=0.2s seed=20261104 ids=424 todo=0 jobs=2
+# nothing to do: every row is already present
+exit=0
+
+## M7 the three tables
+$ python3 .ultramath/smw10xhmu/m1/bench/run.py summary --out .ultramath/smw10xhmu/m1/bench/results/baseline.csv --ids .ultramath/smw10xhmu/m1/bench/train424.txt
+none                   attempts=424/424 solved=0 rate=0.000 median_len=0 mean_len=0.0 range=[0,0] cpu=0.4s median_cpu=0.001s cpu_per_solved=0.000s
+published              attempts=424/424 solved=424 rate=1.000 median_len=26 mean_len=33.6 range=[7,159] cpu=1.5s median_cpu=0.003s cpu_per_solved=0.003s
+exit=0
+
+$ python3 .ultramath/smw10xhmu/m1/bench/run.py summary --out .ultramath/smw10xhmu/m1/bench/results/baseline.csv --ids .ultramath/smw10xhmu/m1/bench/sample200.txt
+none                   attempts=200/200 solved=0 rate=0.000 median_len=0 mean_len=0.0 range=[0,0] cpu=0.2s median_cpu=0.001s cpu_per_solved=0.000s
+published              attempts=200/200 solved=0 rate=0.000 median_len=0 mean_len=0.0 range=[0,0] cpu=0.9s median_cpu=0.004s cpu_per_solved=0.000s
+exit=0
+
+$ python3 .ultramath/smw10xhmu/m1/bench/run.py summary --out .ultramath/smw10xhmu/m1/bench/results/smoke.csv --ids .ultramath/smw10xhmu/m1/bench/train424.txt
+smoke_greedy           attempts=424/424 solved=0 rate=0.000 median_len=0 mean_len=0.0 range=[0,0] cpu=119.7s median_cpu=0.281s cpu_per_solved=0.000s
+exit=0
+
+$ python3 .ultramath/smw10xhmu/m1/bench/run.py summary --out .ultramath/smw10xhmu/m1/bench/results/smoke.csv --ids .ultramath/smw10xhmu/m1/bench/sample200.txt
+smoke_greedy           attempts=200/200 solved=0 rate=0.000 median_len=0 mean_len=0.0 range=[0,0] cpu=48.9s median_cpu=0.244s cpu_per_solved=0.000s
+exit=0
+
+## M8 merge gate: every path currently in runs/best.tsv, re-verified
+$ python3 .ultramath/smw10xhmu/m1/bench/run.py verify --paths runs/best.tsv
+verified 1357 of 1357 paths from runs/best.tsv
+exit=0
+
+## M9 is the sample representative of the pool it came from
+$ python3 .ultramath/smw10xhmu/m1/bench/sample_stats.py
+wrote /workspace/nucleus/work/projects/p-412f6dd3641848eaad4bbd59bf746fae/repo/.ultramath/smw10xhmu/m1/bench/results/sample_stats_sample200.json
+n=200 of 8758  mean pool 27.424 sample 27.465  median pool 28 sample 29  KS D=0.0477 p=0.7551
+exit=0
+
+$ python3 .ultramath/smw10xhmu/m1/bench/sample_stats.py --ids .ultramath/smw10xhmu/m1/bench/train424.txt --from-file data/train.in
+wrote /workspace/nucleus/work/projects/p-412f6dd3641848eaad4bbd59bf746fae/repo/.ultramath/smw10xhmu/m1/bench/results/sample_stats_train424.json
+n=424 of 424  mean pool 14.618 sample 14.618  median pool 14 sample 14  KS D=0.0 p=1.0
+exit=0
+
+## M10 the official verifier CLI on the 424 published paths
+official verifier exit=0
+accepted=True ok=424 of 424
+
+## done
