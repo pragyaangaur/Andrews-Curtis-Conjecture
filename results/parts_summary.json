@@ -27,22 +27,70 @@
   {
    "path": "submission/ac/part-03.txt",
    "exit": 0,
-   "lines": 354,
-   "ok": 354
+   "lines": 500,
+   "ok": 500
   },
   {
    "path": "submission/stable/part-03.txt",
    "exit": 0,
-   "lines": 354,
-   "ok": 354
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/ac/part-04.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/stable/part-04.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/ac/part-05.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/stable/part-05.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/ac/part-06.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/stable/part-06.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/ac/part-07.txt",
+   "exit": 0,
+   "lines": 426,
+   "ok": 426
+  },
+  {
+   "path": "submission/stable/part-07.txt",
+   "exit": 0,
+   "lines": 426,
+   "ok": 426
   }
  ],
- "accepted": 1354,
+ "accepted": 3426,
  "proved": 32,
  "lengths": {
   "min": 8,
-  "max": 1498,
-  "median": 416
+  "max": 6380,
+  "median": 249
  },
- "total_moves": 663718
+ "total_moves": 1093561
 }
