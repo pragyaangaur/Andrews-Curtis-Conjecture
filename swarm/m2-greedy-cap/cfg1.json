@@ -1,0 +1,9 @@
+[
+ {"name": "base", "params": {}},
+ {"name": "tie_abelian", "params": {"tie": "abelian"}},
+ {"name": "nocap", "params": {"cap0": 1000}},
+ {"name": "cap12", "params": {"cap0": 12}},
+ {"name": "kick20", "params": {"kick": 20}},
+ {"name": "slack6", "params": {"slack": 6}},
+ {"name": "restart_start", "params": {"restart": "start"}}
+]

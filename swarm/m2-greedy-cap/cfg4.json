@@ -1,0 +1,6 @@
+[
+ {"name": "kick20_nocap", "params": {"kick": 20, "cap0": 1000}},
+ {"name": "kick20_cap4", "params": {"kick": 20, "cap0": 4}},
+ {"name": "kick20_cap8", "params": {"kick": 20, "cap0": 8}},
+ {"name": "kick20_grow0", "params": {"kick": 20, "grow": 0}}
+]
