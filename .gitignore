@@ -30,3 +30,8 @@ results/*.out
 
 # swarm scratch
 .ultramath/
+
+# more build artefacts and stale run output
+acc/smove
+acc/splice
+*.bad
