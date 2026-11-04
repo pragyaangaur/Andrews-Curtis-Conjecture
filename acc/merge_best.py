@@ -13,6 +13,7 @@ sys.path.insert(0, "acc")
 import engine as E
 
 BEST = "runs/best.tsv"
+FAST = os.environ.get("MERGE_FAST") == "1"   # replay deferred to the official verifier at part build 
 
 
 def load_init(path="data/scored.in"):
@@ -47,7 +48,17 @@ def main():
     added = improved = rejected = 0
     for path in sorted(files):
         method = os.path.basename(path).replace(".out", "")
-        for line in open(path):
+        # only read what existed when we opened the file: a run in progress is
+        # appending to its output, and iterating to EOF would never finish
+        try:
+            limit = os.path.getsize(path)
+        except OSError:
+            continue
+        consumed = 0
+        for line in open(path, errors="replace"):
+            consumed += len(line)
+            if consumed > limit:
+                break
             p = line.rstrip("\n").split("\t")
             if len(p) < 4 or p[1] == "-1":
                 continue
@@ -66,10 +77,11 @@ def main():
             except Exception:
                 rejected += 1
                 continue
-            ok, _ = E.check_path(init[cid], moves)
-            if not ok:
-                rejected += 1
-                continue
+            if not FAST:
+                ok, _ = E.check_path(init[cid], moves)
+                if not ok:
+                    rejected += 1
+                    continue
             proved = "yes" if (len(p) > 4 and p[4] == "P") else "no"
             if cid in best and best[cid][0] == ln and best[cid][2] == "yes":
                 proved = "yes"
@@ -90,6 +102,16 @@ def main():
     print("best.tsv: %d ids (%d new, %d improved, %d rejected)" % (len(best), added, improved, rejected))
     prov = sum(1 for v in best.values() if v[2] == "yes")
     print("  proven optimal: %d" % prov)
+    # Always filter through the official verifier at the end. Replay alone does
+    # not enforce the competition limits, so a path can reach the target and
+    # still be illegal because an intermediate relator grew too long. Leaving
+    # that to a separate step invited a count inflated by ninety nine rows.
+    if os.environ.get("MERGE_NO_CLEAN") != "1":
+        import subprocess as _sp
+        r = _sp.run([sys.executable, "acc/clean_best.py"], capture_output=True, text=True)
+        for line in r.stdout.splitlines():
+            if line.startswith("clean:") or "DROPPED" in line:
+                print("  " + line)
     return 0
 
 
