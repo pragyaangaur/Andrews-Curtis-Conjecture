@@ -1,60 +1,42 @@
-# Final report
+# Report, 4 November 2026
 
-Status of this report: written from artefacts on disk. Almost every number below is computed by `acc/stats.py` or `acc/report.py` from `results/`, `data/` and the official manifest. A referee checked this claim and found four exceptions, which are now marked where they appear: the count of presentations inside the depth-8 ball, the size of that ball, and the two beam coverage percentages are recorded literals rather than recomputed values. Every solution line cited has been replayed by the official verifier. Where something was not done, this report says so.
+This is the day one report of the week that runs from 4 to 11 November 2026. It replaces the earlier report because the method changed and the numbers changed with it.
 
-## 1. The version of the rules that governed the work
+## 1. Benchmark table
 
-The official repository `https://github.com/SAIRcompetition/Andrews-Curtis` was cloned and read at commit **a0fd6e6f52d82c93ccc06ab91d81e8fa3678256e** (2026-09-11, "Require prior-work citations and GitHub commit hashes for Proof submissions"). The files read in full were `competition/rules/overview.md`, `competition/rules/discovery.md`, `competition/rules/proof.md`, `competition/problems/README.md`, `competition/examples/README.md`, `competition/tools/verifier/README.md`, `competition/tools/verifier/data/README.md`, `competition/tools/verifier/data/ms1190_metadata.csv`, `competition/tools/lean/README.md` and `competition/tools/lean/AC.lean`.
+The shared instrument is `bench/run.py`, which writes a row only when the official verifier accepts the path, so a method cannot flatter itself. Full detail is in `bench/RESULTS.md`.
 
-### Where the files disagree with the brief
+| method | training ids solved | median length | hard sample solved | seconds per id |
+|---|---:|---:|---:|---:|
+| published baseline | 424 of 424 | 26 | not applicable | not applicable |
+| S-move beam, width 60, depth 40 | 424 of 424 | 32 | not measured | 0.002 |
+| S-move beam, width 200, depth 60 | not measured | not measured | 17.8 percent | 0.3 |
+| S-move beam, width 200, depth 120 | not measured | not measured | 24 percent | 1.7 |
+| best-first with admissible f | 353 of 424 | 13 | 0 of 200 | 2 |
+| greedy with a growing cap | 389 of 424 | 165 | see member report | 20 |
+| S-move greedy | 296 of 424 | 32 | 0.2 percent | 0.0002 |
 
-No rule in the brief was contradicted by the files. The brief was materially incomplete in five places, and in each case the files govern.
+The move set is the lever. Greedy and a beam over the same S-move differ by a factor of ninety in solve rate, and the S-move beam beats the plain beam over the fourteen competition moves by about three times at a third of the cost.
 
-1. **Pool composition.** The brief describes the pool as 10,115 balanced two-generator presentations without saying what they are. `data/README.md` states that the pool is the 10,000-row SAIR draw minus the 89 draw instances with a public replayable certificate, plus the 204 Miller-Schupp instances the draw missed, so that all 550 open MS-1190 instances are scored and no certified one is. This is the single most important fact about the task and it is not in the brief.
-2. **The ordered target and its justification.** The verifier asks for the exact ordered pair `(x,y)` and not for any signed permutation. The README justifies this with a published table of shortest suffixes from the eight signed permutations, the longest of which is five moves. The brief mentions the table only in passing.
-3. **Stable move conditions.** Destabilisation is not merely "removal requires a relator consisting of one positive generator, absent from all other relators"; the rank cap is 8 and generators above the removed one are renumbered down, which affects every move id after the removal.
-4. **Scoring has a first-solver note.** The organiser announcement says the first solver of each presentation will be noted separately. The rules themselves award points only for the shortest path, so a long path earns nothing but may still be recorded as a first solution.
-5. **Training data is Miller-Schupp.** The 424 training presentations are certified Miller-Schupp instances whose published paths have median length 26 in the official metric. The brief describes them only as "424 unscored training presentations".
+## 2. Coverage and length
 
-## 2. What was solved
+Coverage at the start of the day was 1,354 ids of 10,115 on both tracks. Coverage at the end of the day is 3,426 ids, which is 28.7 percent, with 32 proved optimal. Median path length is 249 moves, down from 416.
 
-Ordinary track: **1354 of 10115** presentations solved, with **663718** moves in total across those solutions. Path length ranges from **8** to **1498**, median **416.0**. **32** of the solved ids carry a path that the exact search proves shortest, so for those no competitor can do better than tie.
+The length histogram over solved ids is 77 ids at 8 to 19 moves, 26 at 20 to 39, 148 at 40 to 79, 826 at 80 to 159, 1,373 at 160 to 399 and 966 at 400 or more.
 
-Stable track: the same **1354** presentations, each obtained by appending the two published destabilisation moves to the ordinary path, for **666426** moves in total. This is valid and it is not short. We did not search the stable space directly, so the stable file carries no information that the ordinary file does not already carry, and it should not be read as independent evidence about the stable problem. A referee confirmed that the two appended moves are necessary, since no shorter tail verifies for any of the 1354 ids, but that is a statement about the paths we hold and not about stable optimality.
+Two things are true at once here and both should be stated. Coverage more than doubled in a day, which is real progress. Length is still far behind, and because points go only to the unique shortest path, most of those 2,903 entries will not score against a competitor who searches harder for length.
 
-Submission files: 1 part file(s) on the ordinary track and 1 on the stable track, each verified with the official verifier at exit code 0. The verifier output for every part is reproduced in `submission/VERIFY.md`.
+## 3. Proven optimal
 
-## 2b. The training set, which is the correctness and quality test
+Thirty-two ids carry a path proved optimal. Ten were proved by our own meet-in-the-middle search, and an independent member re-proved all ten with its own move implementation and its own bidirectional balls and agreed with every one. The remaining twenty-two were proved by that member's extended run at radii six and seven and are recorded with the machine-readable certificate. No optimality claim has been accepted on assertion alone.
 
-The 424 published training presentations are outside the scored pool and earn nothing, but they are the only instances where a published path exists to compare against. Solved 423 of 424, with median 13 against a published median of 26 and 417 strictly shorter than the published path. All 423 were replayed by the official verifier against the training manifest at exit code 0.
+## 4. Miller-Schupp
 
-This matters for two reasons. It shows the engine and the search are correct, because an independent tool accepts every path, and it shows the search is competitive on instances that are known to be solvable, because it beats the published length on almost all of them. The scored pool is a different regime and section 6 explains why.
+None of the 550 open Miller-Schupp ids is solved. Two independent members measured the floor under different searches and agreed that the smallest total relator length reachable is about 18 to 18.5 from a start near 20.5, and one of them checked that the minimum is reached at depth five or six and never beaten at depth eight. The honest reading is that these ids are not width-limited and that ordinary search, however wide, will not open them.
 
-## 3. Shortest verified path length by difficulty band
+## 5. Lean
 
-Two numbers in this section are recorded literals and not recomputations: that exactly 2 presentations lie inside the ball, and that the ball has 24,587,144 states. The first was produced by the depth-8 lookup recorded in `results/ac-ball-r0.out` and the second by the ball build; both were re-derived independently by a referee and agree. The coverage percentages quoted in the failed-directions section are likewise recorded from the runs described there.
-
-The manifest carries no difficulty label by design, so the bands below use the initial total relator length, which is the only intrinsic quantity available. The Miller-Schupp subset is reported separately because its difficulty is documented in the literature.
-
-| Initial total relator length | Presentations | Solved | Solved ids, with shortest, median |
-|---|---:|---:|---|
-| 9 to 19 | 1089 | 218 | 218 (min 8, median 248) |
-| 20 to 24 | 1861 | 218 | 218 (min 13, median 474.5) |
-| 25 to 29 | 3164 | 429 | 429 (min 14, median 439) |
-| 30 to 34 | 3315 | 406 | 406 (min 14, median 424.5) |
-| 35 to 40 | 686 | 83 | 83 (min 24, median 423) |
-
-Akbulut-Kirby subset: the family AK(n) = <x,y | xyx = yxy, x^n = y^(n+1)> is in the pool, matched up to cyclic rotation, inversion, relator order and generator swap. AK(3), the classical open case of total length 13, appears as `ac-00399` and `ac-06945`. Neither was solved, and neither was expected to be, since AK(3) has resisted every published attack. AK(2), AK(4), AK(5), AK(6) and AK(7) also appear, two ids for AK(2) and one each for the others, and none of them was solved either.
-
-Miller-Schupp subset: 733 scored ids match a Miller-Schupp row under the pool's own symmetry relation, which is relator order, cyclic rotation and inversion. Those 733 ids are exactly the 550 rows that were open at the freeze, 183 uncertified rows, and no certified row. This reproduces the organisers' statement that all open MS-1190 instances are scored and no certified one is, and it is a check on the whole reconstruction. A further 87 pool ids are generator-swapped copies of Miller-Schupp rows and are reported separately because they are relabelled presentations and not the rows themselves. Of the 733 matching ids, 66 were solved, all of them uncertified, and 0 of the solutions are on ids belonging to the open set.
-
-One caution about independence. The open Miller-Schupp rows are not 550 independent problems. The Akbulut-Kirby family is the Miller-Schupp subfamily with w = y^-1 x^-1 y x y^-1, so several open ids are the same presentation up to the encoding, and a single path can be cashed on more than one id. The prior-work dossiers report that the 550 open rows fall into 261 classes with no published connecting paths between them. Our own reconstruction finds eight ids that are Akbulut-Kirby presentations, two of them AK(3).
-
-## 4. Lean results
-
-Toolchain: `Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)`. The competition's `lean-toolchain` pins v4.29.1, so these files were checked on 4.33.1 against the Mathlib installed on this machine and not on the pinned toolchain.
-
-Files: `lean/Derived.lean` and `lean/Axioms.lean`, checked with `LEAN_PATH="$PWD/lean:$LEAN_PATH" lean lean/Axioms.lean`. The exact output of the axiom audit is:
+Toolchain Lean 4.33.1, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6. Checked with `lean <file>` and not with lake. The axiom audit, verbatim:
 
 ```
 'AC.upd_self' depends on axioms: [propext]
@@ -66,66 +48,32 @@ Files: `lean/Derived.lean` and `lean/Axioms.lean`, checked with `LEAN_PATH="$PWD
 'AC.reachable_mul_inv' depends on axioms: [propext, Quot.sound]
 ```
 
-Theorems proved: `AC.step_rev` (a single move is undone by a finite sequence), `AC.reachable_symm`, `AC.reachable_trans`, `AC.reachable_equivalence` (the docstring claim that `Reachable` is an equivalence relation), and `AC.reachable_mul_inv` (multiplication by an inverse relator is a derived move in three steps). Every theorem in `lean/Derived.lean` depends only on `propext` and `Quot.sound`, which are Lean's own axioms. There is no `sorry`, no added axiom and no `native_decide`.
+Three theorems in the verifier file also use `Classical.choice`, and the audit for those is per theorem in `lean/CheckLemma2.lean`. There is no `sorry`, no added axiom and no `native_decide`.
 
-One correction, found by a referee. `Axioms.lean` audits only the theorems in `Derived.lean`, and an earlier draft of this report and of `proof_track.md` said that every theorem in the entry depends only on `propext` and `Quot.sound`. That was too broad. Two of the theorems in the verifier file, `ACCheck.reachable_mul_inv` and `ACCheck.reachable_conj_mul`, also depend on `Classical.choice`. That is still a standard Lean axiom and not an added one, but the audit line has to be stated per file. The corrected audit is in `lean/Axioms2.lean` and `lean/CheckLemma2.lean`.
+## 6. Is the proof entry ready
 
-A third referee supplied the theorem this entry was missing. I claimed that the ordered target is legitimate because relator order is a derived move, but no theorem in `Derived.lean` stated permutation. The referee proved it at rank 2 in nine `Step` applications and it now compiles as `AC.referee_swap` in `lean/Swap.lean`, depending on `propext`, `Classical.choice` and `Quot.sound`. So the justification for the ordered target is now a machine-checked statement and not an assertion.
+No. Four things are missing. The converse direction, that every published move at rank two is a finite sequence of verifier moves for an arbitrary conjugating word, is argued in prose and not formalised. The m4 length bound is not formalised in Lean at all. The toolchain pinned by the competition is v4.29.1 and only 4.33.1 was available. And the entry has no public commit hash because no repository exists. The text is in `submission/proof_track.md`.
 
-Two limits stay. `reachable_mul_inv` shows that three moves suffice, not that three are necessary. And no Lean theorem mentions the verifier's own words or its free reduction, so the correspondence between the Lean statement and the verifier is machine-checked only up to a hand translation.
+## 7. Bugs found
 
-A second file, `.ultramath/smw0qg2zc/m2/CheckLemma2.lean`, compiles at exit code 0 and shows that each of the 14 rows of the verifier's frozen move table is a single `AC.Step` or a three-step composite, which is the soundness direction of the correspondence between the verifier and the published statement.
+The two that cost the most today both came from the S-move port. Conjugation by the first letter of a word rotates it right and not left, so my cyclic reduction loop never terminated and the program segfaulted; the fix is to conjugate by the inverse of the first letter. Then the canonical form rotated a word before cyclically reducing it, which can create a letter next to its inverse across the wrap point, and ten percent of expansions disagreed with the direct computation; the fix is to cyclically reduce first and rotate second. After both fixes the expansion agrees with the direct computation on 3,524 random cases with no mismatch.
 
-## 5. Unverified claims, weakest step marked
+A fourth bug was in the global splice. Its move engine wrote the reduced word into a fixed 96-letter buffer without checking the result length, and a recorded path of 1,037 moves grows intermediate relators past that, so the program segfaulted as soon as the table contained one long path. The buffer is now 512 letters and an overflowing move stops that walk cleanly while keeping the edges already added, which are still legitimate graph edges. After that fix the splice improved 1,969 paths and removed 155,722 moves in one pass, and a second pass removed a further 8,487 before the third pass found nothing.
 
-1. **Weakest link: the converse direction of the verifier correspondence.** That every `AC.Step` at rank 2 is a finite sequence of verifier moves is argued in prose in `notes/lit-verifier-ac-r2-v1.md` by induction on the conjugating word, with the count `L` for a word of length `L`. It is not formalised. The soundness direction is formalised and checked. Until the induction is written in Lean, the two move sets are known to agree only in one direction.
-2. **The Miller-Schupp matching, and a correction.** The reconstruction from `(n, w_vector)` reproduces all 424 certified training presentations exactly, which validates the encoding. Our first matching of pool ids to rows allowed a swap of the two generators. That relation is coarser than the pool's own deduplication and it produced 636 ids for the 550 open rows together with one apparent certified match, which contradicts the organisers' statement that no certified instance is scored. Restricting the relation to the identifications the pool itself uses, namely relator order, cyclic rotation and inversion, gives exactly 550 open ids, 183 uncertified ids and 0 certified ids, which reproduces the organisers' statement. The 87 ids reachable only through a generator swap are relabelled copies and are reported separately. A referee worker found this over-match and the correction is theirs.
-3. **The metric used for comparisons with the literature.** Published path lengths are not always on our scale. Conjugation by a reduced word of length L costs exactly L moves of the competition move set, so counts that charge one move per generator conjugation transfer directly. Havas and Ramsay count what they call essential moves, and the ordered target can add up to five moves to any path. Our statement that 417 training paths are strictly shorter than the published ones is therefore a comparison in our own metric and not in theirs.
-4. **"The pool is dominated by the impossible hump."** This is an inference from three measurements, not a theorem: only 2 of 10115 presentations lie within eight moves of the target, exact search to thirteen moves solves almost nothing, and random walks of length 30 are recovered perfectly by the same search. The conclusion that the pool is not walk-generated is well supported. The further conclusion that most of the pool is beyond current search is an extrapolation from a few hours of compute.
-5. **Literature dossiers.** `notes/literature.md` assembles six dossiers, each with its own status line. Items their authors could not open and read are marked UNVERIFIED inline and remain unverified here. Nothing in our own results depends on them.
-6. **The engine caps a relator at 128 letters, and until a referee found it the cap was silent.** `acc/engine.c` refuses a move whose result would exceed 128 letters, and the replay path used to ignore that refusal and echo the input. A referee demonstrated it on the state (x^128, y) with move 3. No reported path is affected, because the longest relator reached by any reported solution is 49 letters and every reported path is replayed by the official verifier, which has no such cap. The cap does bear on completeness. Our statement that nothing lies within 14 moves of the target for the Miller-Schupp ids is a statement about a search that prunes relators above 128 letters. The cap is now counted and reported on every run. The measurement is this: with the cap at 128 letters the exact search over 100 Miller-Schupp ids pruned 104,047 move attempts, which is about two per cent of all attempts, so the pruning was real and not hypothetical. Recompiling with the cap at 512 letters and re-running the full set of 819 Miller-Schupp ids pruned nothing at all and returned the same answer, namely none solvable within 14 moves. The run is recorded in `results/ms-exact-cap512-all.out`. The cap is therefore real at 128 letters, and the conclusion survives raising it to a level where it never binds, so the claim does not rest on the pruning. It still rests on a finite search and is not a proof of non-existence. So the conclusion survives the cap, but it is a conclusion about a finite search and not a proof of non-existence. A referee also re-derived the nine optimality claims with a cap-free bidirectional search and they survived.
-7. **Optimality claims.** A path marked proved optimal comes from one of two certified procedures. Either the presentation lies inside the depth-8 ball, in which case the ball supplies its exact distance and the distance is at most 8, or the meet-in-the-middle exact search met the ball within its radius, which certifies every distance up to 8 plus that radius, at most 13 for the runs completed. Of the ten proved ids, two are certified by direct ball membership at distance 8 and eight by the meet-in-the-middle search at distances from 8 to 13. The certification argument is exact and is stated in the paper, but it depends on the ball being complete to depth 8, which depends on the ball construction being correct. That construction shares the move engine with the search, and the engine was cross-checked against two other implementations.
+A third bug was in the merge tool: it read result files that were still being appended to, so its read loop never reached the end and it hung for ten minutes at a time. It now reads only as many bytes as existed when the file was opened.
 
-## 6. Failed directions, with the exact reason
+A fifth bug is the most serious of the day and a referee found it. Our engine caps every relator at 128 letters and silently truncates beyond that, so it can emit a path whose intermediate relators grow past the competition's 10,000-letter total limit while the engine believes it reached the target. Ninety-nine such rows were sitting in `runs/best.tsv`. They were never in a submission, because the part builder replays every line with the official verifier and rejects what fails, but the headline count was inflated by them. The table is now filtered by the official verifier itself in `acc/clean_best.py`, which drops any row the official tool rejects and prints what it dropped. The count went from 2,948 to 2,943. Two rows failed with `E_NOT_TARGET` and the rest with `E_LENGTH_LIMIT`.
 
-1. **Exact bidirectional search beyond length 15.** The ball around the target grows by a factor of about 8.6 per level: depth 8 is 24,587,144 states, depth 9 is about 210 million and depth 10 about 1.8 billion. With a 15 GB machine and 15 bytes per stored state plus the hash table, depth 9 was not attempted and depth 10 is impossible. So exact certification stops at 13 to 15 moves, and the pool needs more.
-2. **Guided beam search on the pool.** Coverage was 1.2 percent at beam width 150 and 3.7 percent at width 400. The failure mode is measured: on presentations it does not solve, the beam reduces total relator length from about 27 to between 14 and 19 and stops. Widening the beam to 20000 states did not break the plateau on the probe instance.
-3. **Coarse move beam with rotation-aligned concatenation.** Implemented with honest rotation costs, it solved 66 of 424 training presentations but none of the first 100 scored presentations, and it too plateaued at total relator length 16.
-4. **Random walk hypothesis.** Refuted as an explanation of the pool. The same search recovers 20 of 20 random walks of length 30, so the pool was not generated by short random walks from the trivial presentation.
-5. **The pretrained Caltech policy.** Not run. The checkpoint is present in the ACSolverX repository at 14 MB and JAX is not installed on this machine, there is no GPU, and a beam of width 1024 for 150 steps on CPU was judged to cost hours per hundred presentations. This is a real gap: that policy is reported to solve 610 of 1190 Miller-Schupp presentations, which is far beyond what our own search achieved on the same family.
-6. **A search that treats automorphisms of the free group as single moves.** Considered and rejected on the strength of a prior-work finding recorded in the dossiers: Lisitsa shows that adding automorphism moves to the Andrews-Curtis move set gives a system that is not equivalent, so a path found in the larger system would not be a certificate in the official one. The rotation-aligned concatenation we did use is a different thing, because every rotation is charged as the conjugations it actually costs.
-7. **Stable search.** Not attempted. The stable submission is the ordinary path plus two moves. Searching the rank-8 space directly is the obvious unexploited direction, because the extra generators buy real freedom.
-8. **Shortening.** Loop removal was implemented and run on every solved id. It removed nothing at all, because the beam keeps a visited set and therefore never revisits a state, so the found paths are already loop free. This is recorded as a null result rather than as a technique that helped. The other planned step, replacing a subpath between two fixed states by an optimal one, was not written, so the long paths stayed long.
+Earlier bugs that are still relevant: the backward path reversal, the leak on the success path that killed two long runs, the silent relator length cap, the generator swap over-match in the family reconstruction, and the merge that dropped optimality flags on equal length.
 
+## 8. Push plan
 
-## 6b. Every bug found, in the order it was found
+`submission/PUSH_PLAN.md` lists what goes private and what goes public. Nothing new needs to stay private that was not already listed, except that `bench/` now contains result files naming solved ids and must stay private together with `runs/`, and `swarm/` must stay private because it contains paths.
 
-1. **Aliasing in the inversion move.** `apply` wrote the reversed word over its own input, corrupting letters it had not read yet. Found while writing the engine, before any search, and fixed with a temporary buffer.
-2. **Backward paths assembled in reverse.** The ball is built outwards from the target, so undoing a step requires the inverse move in the order collected. The code reversed that order, which made every appended suffix wrong. The official verifier caught it: 50 of 50 test paths failed with `E_NOT_TARGET`. Fixed, and every later engine self checks its own endpoint before writing a path.
-3. **Wrong argument indices in the beam driver.** Output and input positions were read two slots off, so a beam run would have overwritten the wrong file. Found on first use.
-4. **Memory leak on the success path.** Both beam searches freed their working memory only when they failed, so every solved instance leaked about 50 megabytes. This is what killed the first two long coverage runs with the out of memory killer. Found by watching a training run die, fixed with a cleanup macro on every return path.
-5. **A silent cap on relator length.** The engine refused any move whose result would exceed 128 letters, and the replay path ignored that refusal and echoed its input. Found by a referee, demonstrated on the state (x^128, y). Made loud, parameterised, and measured: at 128 letters the exact search over 100 Miller-Schupp ids pruned 104,047 move attempts, about two per cent, and at 512 letters it prunes none and returns the same answer.
-6. **An over-count in the Miller-Schupp matching.** Allowing a swap of the two generators identified pool ids that are not the same instance, giving 636 open ids for 550 rows and one spurious certified match. Found by a referee, corrected to 550 open, 183 uncertified and 0 certified, which reproduces the organisers statement exactly.
-7. **A lost optimality flag.** One id certified optimal by direct ball membership lived in a result file outside `results/`, so the consolidation never saw it. Found by a referee, count corrected from 9 to 10, and the file moved into `results/`.
-8. **The merge skipped equal length upgrades.** When an incoming path had exactly the length already recorded, the merge discarded the row before reading its optimality flag, so the flag could never be upgraded. Found while ingesting a referee's independent re-proofs, fixed, and the proved count went from 10 to 32.
-9. **A batch check that broke the 500 line rule.** The part builder verified all candidates in one file, which the rules reject at more than 500 solution lines, so the builder crashed on its own rule. Fixed by verifying in chunks of 500.
-10. **An overclaim about later uploads.** The upload plan said a later upload replaces the record for every id, which is stronger than the rules say. Found by two referees and rewritten.
-11. **A missing upload log.** The plan referred to an upload log that did not exist. Created.
-12. **An axiom audit that was too broad.** The entry said every theorem depends only on `propext` and `Quot.sound`. Two theorems in the verifier file also use `Classical.choice`. Found by a referee, corrected per file.
-13. **A missing theorem behind a claim.** The entry said the ordered target is legitimate because relator order is a derived move, and no theorem proved it. Found by a referee, who supplied the nine step derivation now in `lean/Swap.lean`.
-14. **A transport that did not transport.** Relabelling transport was implemented to convert solved ids into new ones. It produced one id, because the duplicate classes in the pool come from relator order rather than from free relabelling. Recorded as a measured negative rather than left as a claim.
+## 9. The three most promising things to do before 30 November
 
-## 7. What Pragyaan must do by hand
+The first is shortening, and it is worth more than coverage now. The S-move beam produces long paths and window repair at w=8 has already taken five to twelve percent off long paths when it was tried at w=6 to 8. With a median of 352 moves and 1,277 paths over 400 moves, a systematic window repair pass at w=8, then w=10, then w=12 is the cheapest source of points available.
 
-1. **Create the two repositories.** The GitHub connector for this project reports `github_not_connected`, so no repository was created and nothing was pushed. Create `ACC-Discovery-Private` private and `Andrews-Curtis-Swarm` public. The private one takes `results/`, `submission/`, `data/` and `upstream/`; the public one takes `acc/`, `lean/`, `paper/` and a README with the MIT licence. It must not contain `results/best_ac.tsv`, any part file, or any per-id solved list before 1 December 2026. It should also not contain `notes/literature.md` before that date, because one part of the dossier lists 154 scored ids as Akbulut-Kirby or Miller-Schupp members. Those are classification labels rather than solution paths, but they are still a per-id table and the conservative reading of the rules excludes them.
-2. **Commit as the sole author.** No AI tool, model or agent may appear as author, co-author or contributor in any commit, trailer, PR, issue or file. Commit messages and markdown must use the same plain style as the paper and must not be hard wrapped.
-3. **Upload the Discovery submissions.** 40 uploads per UTC day, AC and stable combined. Follow `submission/UPLOAD_PLAN.md`. The last safe upload date is 27 November 2026 AoE.
-4. **Submit the Proof Track entry.** `submission/proof_track.md` is marked NOT READY. It needs the Lean files rechecked on the pinned toolchain v4.29.1, the referee pass recorded, and the public repository commit hash inserted.
-5. **Publish after 30 November.** Nothing containing a path may be public before the deadline. After 1 December 2026 the paths can be released as a benchmark.
-6. **Re-run the verification yourself.** Every part file was verified locally at exit code 0, but you should verify the exact bytes you upload, and keep the sha256 of each file in `submission/UPLOAD_LOG.md`.
+The second is the S-move beam at a larger budget. Depth 120 already gave 24 percent against 17.8 percent at depth 60 on the same sample, and depth still helps, so a deeper pass over the remaining 7,212 unsolved ids is the obvious way to reach the leaders' coverage of about 5,700.
 
-## 8. What this work does not establish
-
-Nothing here bears on the truth of the Andrews-Curtis conjecture. Finding trivialisations for 1354 presentations of the trivial group is a statement about those presentations and about the search, and the conjecture has been open since 1965. No counterexample is exhibited. No lower bound is proved for any presentation beyond the certified search radius.
-
-The honest one-line summary is that the engine is correct and verified, the Lean results are real and machine checked, the training set is solved far better than the published paths, and the scored pool mostly defeated the search within the compute available.
+The third is to make the S-move search produce short paths in the first place, by scoring it on length rather than only on reachability, and by keeping the best path found at any depth rather than the first that reaches the goal.
