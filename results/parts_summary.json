@@ -89,8 +89,8 @@
  "proved": 32,
  "lengths": {
   "min": 8,
-  "max": 6380,
-  "median": 249
+  "max": 5584,
+  "median": 124
  },
- "total_moves": 1093561
+ "total_moves": 529910
 }

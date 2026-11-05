@@ -35,3 +35,4 @@ results/*.out
 acc/smove
 acc/splice
 *.bad
+acc/trunc
