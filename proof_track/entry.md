@@ -21,11 +21,11 @@ The converse is in `lean/Converse.lean`. Define `VStep` as the verifier's move r
 * `AC.step_to_vstep` shows that every single `Step` at rank two is a finite sequence of `VStep`s.
 * `AC.reachable_to_vstep` extends that to arbitrary finite sequences.
 
-Together with the earlier direction, this makes the correspondence between the published conjecture and the scored verifier exact at rank two, which is the only rank the competition scores. It also justifies the ordered target `(x, y)`: relator order and inverse multiplication are derived moves, so demanding one particular ordering loses nothing.
+Together with the earlier direction, this makes the correspondence between the published conjecture and the scored verifier exact at rank two, which is the only rank the competition scores. It also justifies the ordered target `(x, y)`, in the only sense that matters for scoring: relator order and inverse multiplication are derived moves, so a path to the unordered standard presentation can be turned into a path to the ordered one, and the shortfall is a bounded number of extra moves rather than an obstruction. What is proved is reachability, not that the two targets have equal distance.
 
 ## Result 2: the exponent-sum matrix and the determinant obstruction
 
-Every `ac-r2-v1` move is a Tietze move, so it preserves the group presented. `lean/Abelian.lean` records the computable form of that fact.
+Every `ac-r2-v1` move is a Tietze move, so it preserves the group presented. That classical fact is not itself formalised here. What `lean/Abelian.lean` proves is the computable form of it: the action of each move on the exponent-sum matrix, which is the image of the presentation in its abelianisation.
 
 Map each word to its exponent-sum vector in `ℤ × ℤ`, the image of the abelianisation, using the free group's universal property. The two relators give a pair of integer vectors, and each kind of move acts on them in a fixed elementary way:
 
@@ -37,13 +37,23 @@ The determinant of the resulting matrix is therefore preserved by multiplication
 
 This is an obstruction rather than a lower bound in the strict sense, and it is worth being precise about which it is. It rules out trivialisation for presentations with the wrong determinant. It gives no lower bound for presentations with the right one, because at that point it is satisfied by every path. The lower-bound use of the same matrix, as a search heuristic, depends on counting elementary row operations and is not formalised here.
 
+## Result 3: the bridge to the verifier's free reduction
+
+Earlier drafts of this entry had to concede that no Lean theorem mentioned the verifier's own word representation or its free reduction, so the link between the formal statement and the Python tool was a hand translation. `lean/FreeReduce.lean` closes that gap.
+
+It models the verifier's `free_reduce` as the verifier actually defines it, a left-to-right stack loop on a list of signed generators, and proves `freeReduce_eq_foldl`, that the loop is exactly the left fold of a one-step function. It proves the output is freely reduced, and `freeReduce_eq_reduce` identifies the model with Mathlib's `FreeGroup.reduce`, so the model is not merely an implementation but the canonical normal form. `freeReduce_eq_iff` and insertion invariance follow as corollaries.
+
+The link back to the verifier's own code is `IntWord.freeReduceInt_map`, which proves that the verifier's integer-word algorithm, decoded into signed letters, is exactly the model. That is the theorem which was missing.
+
+On top of that, all fourteen rows of the move table are formalised as `applyMove`, and `RankTwo.applyMove_reachable` proves each one is `AC.Reachable` in the published statement after its internal free reductions, in one or three steps, lifted to whole paths by `RankTwo.path_reachable`. A real seven-move path from the training data is replayed by `decide` in `RankTwo.train0160_reachable`, and the official verifier accepts the same path.
+
+The model was differential tested against the verifier's Python on one thousand words and two thousand evaluations with no mismatch. That test was run outside this repository and its output is not shipped here, so the claim rests on the run rather than on an artifact a reader can rerun; the Lean statements themselves are in the repository and are what the audit covers. Sixty theorems carry the file and there is no `sorry`.
+
 ## What is not established
 
-Nothing here touches the conjecture. No counterexample is exhibited, no case resolved, and the abelian obstruction is vacuous on the competition's actual pool, whose presentations were chosen to have the right determinant. Two limits are worth stating plainly.
+Nothing here touches the conjecture. No counterexample is exhibited, no case resolved, and the abelian obstruction is vacuous on the competition's actual pool, whose presentations were chosen to have the right determinant.
 
-The toolchain pinned by the competition is v4.29.1 and only 4.33.1 was available on the machine used, so these files are checked on 4.33.1.
-
-No Lean theorem here mentions the verifier's own word representation or its free reduction function. The bridge between the Lean statement and the Python verifier is a hand translation that has been checked move by move against the verifier's table, not a formalisation of the verifier itself. That remains the honest weakest link in the correspondence, and it is a separate piece of work.
+One limit remains and it is a tooling limit rather than a mathematical one. The competition pins Lean v4.29.1. That toolchain installs on the build machine and the Mathlib-free core of the model compiles on it, but a full pinned build needs Mathlib, which requires a git fetch that the standing rules of this project forbid. The files here are therefore compiled on 4.33.1 against the Mathlib already present, and a reader on the pinned toolchain should recheck them.
 
 ## Evidence
 
@@ -51,6 +61,7 @@ No Lean theorem here mentions the verifier's own word representation or its free
 |---|---|---|
 | `lean/Converse.lean` | the converse direction | 4 |
 | `lean/Abelian.lean` | exponent sums and the determinant | 7 |
+| `lean/FreeReduce.lean` | the verifier's free reduction, bridged | 60 |
 | `lean/CheckLemma2.lean` | verifier soundness, fourteen rows | 5 |
 | `lean/Derived.lean` | equivalence relation, inverse multiplication | 5 |
 | `lean/Swap.lean` | relator permutation in nine moves | 1 |

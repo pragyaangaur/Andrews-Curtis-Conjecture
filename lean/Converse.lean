@@ -23,8 +23,14 @@ set_option autoImplicit false
 namespace AC
 
 /-- The verifier's move at rank two: invert a relator, multiply one relator by
-the other, or conjugate one relator by a generator or by its inverse. These are
-exactly the fourteen rows of `ac-r2-v1`, grouped the way the table groups them. -/
+the other, or conjugate one relator by a generator or by its inverse.
+
+Twelve of the fourteen rows of `ac-r2-v1` appear here directly. The two that do
+not are rows 3 and 5, multiplication by the inverse of the other relator, and
+those are not omitted from the correspondence: they are three-step composites,
+as `AC.reachable_mul_inv` in `lean/Derived.lean` shows, and the argument below
+therefore covers them through that derived move rather than as a single
+constructor. -/
 inductive VStep : Relators 2 → Relators 2 → Prop
   /-- Moves 0 and 1: invert a relator. -/
   | inv (R : Relators 2) (i : Fin 2) : VStep R (Function.update R i (R i)⁻¹)
