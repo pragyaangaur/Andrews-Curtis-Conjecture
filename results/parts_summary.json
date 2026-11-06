@@ -75,22 +75,94 @@
   {
    "path": "submission/ac/part-07.txt",
    "exit": 0,
-   "lines": 426,
-   "ok": 426
+   "lines": 500,
+   "ok": 500
   },
   {
    "path": "submission/stable/part-07.txt",
    "exit": 0,
-   "lines": 426,
-   "ok": 426
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/ac/part-08.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/stable/part-08.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/ac/part-09.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/stable/part-09.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/ac/part-10.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/stable/part-10.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/ac/part-11.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/stable/part-11.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/ac/part-12.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/stable/part-12.txt",
+   "exit": 0,
+   "lines": 500,
+   "ok": 500
+  },
+  {
+   "path": "submission/ac/part-13.txt",
+   "exit": 0,
+   "lines": 230,
+   "ok": 230
+  },
+  {
+   "path": "submission/stable/part-13.txt",
+   "exit": 0,
+   "lines": 230,
+   "ok": 230
   }
  ],
- "accepted": 3426,
- "proved": 32,
+ "accepted": 6230,
+ "proved": 67,
  "lengths": {
   "min": 8,
-  "max": 5584,
-  "median": 124
+  "max": 17098,
+  "median": 144
  },
- "total_moves": 529910
+ "total_moves": 1874082
 }
