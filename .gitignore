@@ -36,3 +36,6 @@ acc/smove
 acc/splice
 *.bad
 acc/trunc
+acc/beam2
+acc/smallball
+*.err
