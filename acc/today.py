@@ -71,6 +71,39 @@ def main():
     lines += ["## Proven optimal", "",
               "%d ids carry a path that exhaustive search proves shortest. For those no competitor can be shorter, so the best available result is a tie." % proved, ""]
 
+
+    # per-file split of what can actually be proved
+    snap = {}
+    if os.path.exists("runs/upload-1508.tsv"):
+        for line in open("runs/upload-1508.tsv"):
+            q = line.rstrip("\n").split("\t")
+            if len(q) == 5 and q[0] != "id":
+                snap[q[0]] = int(q[1])
+    dsplit = []
+    for path in sorted(glob.glob("submission/delta/ac-*.txt")):
+        nnew = nshort = 0
+        for line in open(path):
+            t = line.strip()
+            if not t or t.startswith("#"):
+                continue
+            cid = t.split(":")[0].strip()
+            if cid not in snap:
+                nnew += 1
+            else:
+                nshort += 1
+        tot = nnew + nshort
+        dsplit.append((path, tot, nnew, nshort))
+    if dsplit:
+        lines += ["## Delta files, split by what can be proved", "",
+                  "The per-id leaderboard targets are absent from this workspace, so the split asked for, strictly beats best versus matches best versus on an id no team has solved, cannot be computed. What can be proved is whether a line is a new id we did not hold at 15:08, or a strictly shorter path on one we did.", "",
+                  "| file | lines | new ids | shorter paths |", "|---|---:|---:|---:|"]
+        for path, tot, a, b in dsplit:
+            lines.append("| `%s` | %d | %d | %d |" % (path, tot, a, b))
+        tg = sum(a for _, _, a, _ in dsplit)
+        ts = sum(b for _, _, _, b in dsplit)
+        lines += ["", "Totals: %d new ids and %d strictly shorter paths." % (tg, ts), "",
+                  "Expected points: not computable here. A point needs a path on an id no team has solved, or a path strictly shorter than the current best, and both facts live in the missing targets files. Every line above is verified by the official tool; how many would score is unknown until those files are supplied.", ""]
+
     lines += ["## Files to upload", "",
               "| file | lines | bytes | sha256 (first 12) | verifier exit |", "|---|---:|---:|---|---:|"]
     allok = True

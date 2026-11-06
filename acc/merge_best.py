@@ -44,7 +44,12 @@ def main():
             if len(p) == 5 and p[0] != "id":
                 best[p[0]] = (int(p[1]), p[2], p[3], p[4])
 
-    files = glob.glob("results/*.out") + glob.glob("runs/*.out")
+    # Swarm members write under swarm/<slug>/ and referee/, which were never
+    # scanned, so verified solutions sat in the tree without reaching the table.
+    files = (glob.glob("results/*.out") + glob.glob("runs/*.out")
+             + glob.glob("swarm/*/*.out") + glob.glob("swarm/*/*/*.out")
+             + glob.glob("referee/*.out") + glob.glob("referee/*/*.out"))
+    files = [f for f in files if not f.endswith(".bad")]
     added = improved = rejected = 0
     for path in sorted(files):
         method = os.path.basename(path).replace(".out", "")
