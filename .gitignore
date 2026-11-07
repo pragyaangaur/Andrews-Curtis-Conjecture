@@ -1,0 +1,7 @@
+# private notes and prompts
+AGENTS.md
+HANDOFF.md
+research/attachments/
+research/OMOS_PROMPT.md
+__pycache__/
+.DS_Store
