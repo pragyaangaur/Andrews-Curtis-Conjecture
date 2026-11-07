@@ -2,9 +2,9 @@
 
 Prepared on 7 November 2026. Submit both through the form at competition.sair.foundation/competitions/acc (Proof Track). The deadline is 30 November 2026 AoE. Each entry is published in the SAIR Contributor Network once submitted.
 
-Both entries link the public repository github.com/pragyaangaur/Andrews-Curtis-Swarm. The commit hash below is the local commit prepared on 7 November and is only valid after that commit is pushed. If anything else is committed first, use the new hash from `git rev-parse HEAD`.
+Both entries link the public repository github.com/pragyaangaur/Andrews-Curtis-Conjecture. The commit hash below is the head of the public repository after the push of 7 November. Later commits do not change it.
 
-Commit hash: `0b89f67d29a601067b0a473ae57c1d5c558bfdb9`
+Commit hash: `8260fad9e38cea270f912397be6bd1fe1581ae26`
 
 ---
 
@@ -14,13 +14,13 @@ Commit hash: `0b89f67d29a601067b0a473ae57c1d5c558bfdb9`
 | --- | --- |
 | Conjecture | AC |
 | Direction | proof |
-| Public GitHub repository link | https://github.com/pragyaangaur/Andrews-Curtis-Swarm |
+| Public GitHub repository link | https://github.com/pragyaangaur/Andrews-Curtis-Conjecture |
 | Git commit hash | the hash above |
 | arXiv or paper link | the Zenodo DOI, if the Zenodo record is made before submitting; otherwise leave empty |
 
 ### Description
 
-This is a set of partial results about balanced two-generator presentations of the trivial group. It does not prove or disprove the Andrews-Curtis conjecture, and AK(3) remains open. The results come from a four-day campaign run with a multi-agent system, in which every accepted result was rerun by an independent referee before it was recorded. Every result carries a rerunnable command or a Lean 4 proof, listed in `research/REPORT.md`. The full account is `research/FINAL_REPORT.md`.
+This is a set of partial results about balanced two-generator presentations of the trivial group. It does not prove or disprove the Andrews-Curtis conjecture, and AK(3) remains open. The results come from a four-day campaign run with a multi-agent system, in which every accepted result was rerun by an independent referee before it was recorded. Every result carries a rerunnable command or a Lean 4 proof, listed in `research/REPORT.md`, and the certificates are in `research/directions/`. The full account is `research/FINAL_REPORT.md`.
 
 What is established:
 
@@ -41,7 +41,7 @@ Work by others that this uses: the AC-19 dataset and the ACSolverX code of Fagan
 | --- | --- |
 | Conjecture | AC |
 | Direction | proof |
-| Public GitHub repository link | https://github.com/pragyaangaur/Andrews-Curtis-Swarm |
+| Public GitHub repository link | https://github.com/pragyaangaur/Andrews-Curtis-Conjecture |
 | Git commit hash | the hash above |
 | arXiv or paper link | leave empty |
 
