@@ -16,7 +16,7 @@ Commit hash: `8260fad9e38cea270f912397be6bd1fe1581ae26`
 | Direction | proof |
 | Public GitHub repository link | https://github.com/pragyaangaur/Andrews-Curtis-Conjecture |
 | Git commit hash | the hash above |
-| arXiv or paper link | the Zenodo DOI, if the Zenodo record is made before submitting; otherwise leave empty |
+| arXiv or paper link | https://doi.org/10.5281/zenodo.24035724 |
 
 ### Description
 
