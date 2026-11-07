@@ -1,5 +1,7 @@
 # Proof Track submissions
 
+Submitted on 7 November 2026 as ACC-P000021 (entry 1) and ACC-P000022 (entry 2).
+
 Prepared on 7 November 2026. Submit both through the form at competition.sair.foundation/competitions/acc (Proof Track). The deadline is 30 November 2026 AoE. Each entry is published in the SAIR Contributor Network once submitted.
 
 Both entries link the public repository github.com/pragyaangaur/Andrews-Curtis-Conjecture. The commit hash below is the head of the `proof-track` branch, a trimmed snapshot under the 20 MB submission limit.
