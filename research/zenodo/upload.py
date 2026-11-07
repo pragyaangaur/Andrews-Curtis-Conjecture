@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Create the Zenodo draft for the Andrews-Curtis census paper and upload the
 two files. Nothing is published unless --publish is given. The API token is
-read from ~/.zenodo_token and is never printed.
+read from ~/.zenodo-token and is never printed.
 
     python3 upload.py                create the draft and upload the files
     python3 upload.py --publish ID   publish the draft with this ID
@@ -10,7 +10,7 @@ import json, os, sys, urllib.request
 
 API = "https://zenodo.org/api"
 HERE = os.path.dirname(os.path.abspath(__file__))
-TOKEN = open(os.path.expanduser("~/.zenodo_token")).read().strip()
+TOKEN = open(os.path.expanduser("~/.zenodo-token")).read().strip()
 REPO = "https://github.com/pragyaangaur/Andrews-Curtis-Conjecture"
 
 
