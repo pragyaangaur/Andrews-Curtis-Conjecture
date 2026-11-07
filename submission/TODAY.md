@@ -1,49 +1,35 @@
-# Today, 2026-11-06 05:03 UTC
+# Today, 2026-11-06 18:57 UTC
 
-Generated from the files on disk. Every exit code below is from running the official verifier on the exact bytes in this directory.
+Judged against the leaderboard snapshot in `runs/leaderboard/`. A line earns a point only if it
+is a path on an id with `best_length` None, or a path strictly shorter than `best_length`.
+A tie is worth a fraction of a point shared between every tied team, which rounds to nothing.
 
-## Since the 4 November baseline
+## Expected points
 
-| measure | baseline | now | change |
-|---|---:|---:|---:|
-| ids held | 3426 | 6230 | +2804 |
-| total moves | 1093561 | 1874082 | +780521 |
-| median length | 249 | 143.5 | -105.5 |
-| paths over 100 moves | 2975 | 4241 | +1266 |
-| paths over 400 moves | 967 | 574 | -393 |
+| track | first solve | strictly beats best | ties | longer | points |
+|---|---:|---:|---:|---:|---:|
+| AC | 0 | 0 | 90 | 6140 | **0** |
+| Stable AC | 0 | 0 | 84 | 6146 | **0** |
 
-**Moves saved since 4 November: -780521 (-71.37% of 1093561).**
+## Delta files
 
-## Proven optimal
+**No delta files were written.** Nothing in the current table satisfies either scoring
+condition, so there is nothing to upload that would earn a point. The table holds 6230 ids, of
+which 90 tie the best known length on AC and 84 tie it on Stable AC; a tie is shared and scores
+approximately nothing. Writing delta files anyway would spend a daily upload for zero return.
 
-67 ids carry a path that exhaustive search proves shortest. For those no competitor can be shorter, so the best available result is a tie.
+## The table
 
-## Delta files, split by what can be proved
+6230 ids, 1874076 moves in total, median length 143.5, 4241 paths over 100 moves.
 
-The per-id leaderboard targets are absent from this workspace, so the split asked for, strictly beats best versus matches best versus on an id no team has solved, cannot be computed. What can be proved is whether a line is a new id we did not hold at 15:08, or a strictly shorter path on one we did.
+Every id in the table was solved by some other team. **None of the 2,672 ids that no team has
+solved appears in our table.** Coverage of ids others already hold earns nothing.
 
-| file | lines | new ids | shorter paths |
-|---|---:|---:|---:|
-| `submission/delta/ac-01.txt` | 500 | 193 | 307 |
-| `submission/delta/ac-02.txt` | 500 | 209 | 291 |
-| `submission/delta/ac-03.txt` | 500 | 238 | 262 |
-| `submission/delta/ac-04.txt` | 500 | 219 | 281 |
-| `submission/delta/ac-05.txt` | 500 | 245 | 255 |
-| `submission/delta/ac-06.txt` | 500 | 301 | 199 |
-| `submission/delta/ac-07.txt` | 500 | 324 | 176 |
-| `submission/delta/ac-08.txt` | 500 | 304 | 196 |
-| `submission/delta/ac-09.txt` | 500 | 345 | 155 |
-| `submission/delta/ac-10.txt` | 442 | 426 | 16 |
-
-Totals: 2804 new ids and 2138 strictly shorter paths.
-
-Expected points: not computable here. A point needs a path on an id no team has solved, or a path strictly shorter than the current best, and both facts live in the missing targets files. Every line above is verified by the official tool; how many would score is unknown until those files are supplied.
-
-## Files to upload
+## Full part files
 
 | file | lines | bytes | sha256 (first 12) | verifier exit |
 |---|---:|---:|---|---:|
-| `submission/ac/part-01.txt` | 500 | 49328 | `a5cee75b3d18` | 0 |
+| `submission/ac/part-01.txt` | 500 | 49309 | `8943a7dacc74` | 0 |
 | `submission/ac/part-02.txt` | 500 | 74388 | `a46c6b3f95e2` | 0 |
 | `submission/ac/part-03.txt` | 500 | 93513 | `7a8f800a2eab` | 0 |
 | `submission/ac/part-04.txt` | 500 | 112904 | `a3beae557c5d` | 0 |
@@ -56,7 +42,7 @@ Expected points: not computable here. A point needs a path on an id no team has 
 | `submission/ac/part-11.txt` | 500 | 388415 | `fd74c828b362` | 0 |
 | `submission/ac/part-12.txt` | 500 | 589829 | `e61f4cdc0b37` | 0 |
 | `submission/ac/part-13.txt` | 230 | 2005668 | `48cff1fea552` | 0 |
-| `submission/stable/part-01.txt` | 500 | 52824 | `d23474677485` | 0 |
+| `submission/stable/part-01.txt` | 500 | 52805 | `be9e36a2853c` | 0 |
 | `submission/stable/part-02.txt` | 500 | 77884 | `1a108d68c573` | 0 |
 | `submission/stable/part-03.txt` | 500 | 97009 | `d9eae09920cc` | 0 |
 | `submission/stable/part-04.txt` | 500 | 116400 | `29543053be3e` | 0 |

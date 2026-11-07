@@ -12,7 +12,7 @@ The submission rule is at most 500 solution lines per file, so the table is spli
 
 ## `submission/ac/part-01.txt`
 
-Solution lines: 500. Bytes: 49328. sha256: `a5cee75b3d181b4b29236630ce783133d8e0f95bcf59b1841626a080e6ab98b7`. Exit code: 0.
+Solution lines: 500. Bytes: 49309. sha256: `8943a7dacc7424f97908813f8af8a9e7f142f6f022c273f8d9c0e2252a3d172b`. Exit code: 0.
 
 ```json
 {
@@ -495,6 +495,13 @@ Solution lines: 500. Bytes: 49328. sha256: `a5cee75b3d181b4b29236630ce783133d8e0
       "work": 253
     },
     {
+      "certificate_hash": "sha256:88d2415108b388f406af56001d95dee319a43478fd0ebc752fe507b266fcba51",
+      "challenge_id": "ac-09594",
+      "length": 15,
+      "ok": true,
+      "work": 169
+    },
+    {
       "certificate_hash": "sha256:95c5ddad46137f4ea2aaf01dd6cf88dd58a6e66d89fe86490b2f1e825c215e57",
       "challenge_id": "ac-00977",
       "length": 17,
@@ -502,18 +509,25 @@ Solution lines: 500. Bytes: 49328. sha256: `a5cee75b3d181b4b29236630ce783133d8e0
       "work": 224
     },
     {
+      "certificate_hash": "sha256:ae4de463df3978ad2c2a99da795cf57f28338b88b54aac84dd19d101b4b78455",
+      "challenge_id": "ac-04359",
+      "length": 17,
+      "ok": true,
+      "work": 204
+    },
+    {
+      "certificate_hash": "sha256:4f63dd00b567f5ac4ef9255619e168ff7c4492ce3dc7878166a7bdb6d0810cd5",
+      "challenge_id": "ac-08327",
+      "length": 17,
+      "ok": true,
+      "work": 201
+    },
+    {
       "certificate_hash": "sha256:8f062bdba06b784392546387a4b27c68277fd32c6d148f5aebaf20ed9e688edb",
       "challenge_id": "ac-08580",
       "length": 17,
       "ok": true,
       "work": 252
-    },
-    {
-      "certificate_hash": "sha256:3d6df5191ba66d7b08d8fe925ac291d4acbc76f22582d1e3195aa412e54e9819",
-      "challenge_id": "ac-09594",
-      "length": 17,
-      "ok": true,
-      "work": 187
     },
     {
       "certificate_hash": "sha256:5d03b5dcfb8bc6e8c225efcc4110c59e2658f8bb8cedd29c9f5063f30bc62ef2",
@@ -530,13 +544,6 @@ Solution lines: 500. Bytes: 49328. sha256: `a5cee75b3d181b4b29236630ce783133d8e0
       "work": 256
     },
     {
-      "certificate_hash": "sha256:f78f8fc873b2934a316e76148a3290412f54d4fdb04c92196ea9654d3efc128a",
-      "challenge_id": "ac-04359",
-      "length": 18,
-      "ok": true,
-      "work": 175
-    },
-    {
       "certificate_hash": "sha256:32cc5b5b131c712b73eb1016b875ffd89d251cc5f4bdd52c727607361c479360",
       "challenge_id": "ac-05896",
       "length": 18,
@@ -549,13 +556,6 @@ Solution lines: 500. Bytes: 49328. sha256: `a5cee75b3d181b4b29236630ce783133d8e0
       "length": 18,
       "ok": true,
       "work": 310
-    },
-    {
-      "certificate_hash": "sha256:d18523680b249895988fdfa7b8ae5995ad49bf41fa3c596a18c117e310793403",
-      "challenge_id": "ac-08327",
-      "length": 18,
-      "ok": true,
-      "work": 209
     },
     {
       "certificate_hash": "sha256:79d44de9d26d23169fd620cc68f9fc5433289ed792bafa46d4b2194ca2e6a6fd",
@@ -579,18 +579,18 @@ Solution lines: 500. Bytes: 49328. sha256: `a5cee75b3d181b4b29236630ce783133d8e0
       "work": 221
     },
     {
+      "certificate_hash": "sha256:2d5ed50fec422b7377c056f4ce37c42c63c9c42fa00ca2e19456f0692a137e5a",
+      "challenge_id": "ac-09058",
+      "length": 19,
+      "ok": true,
+      "work": 298
+    },
+    {
       "certificate_hash": "sha256:1881a672ca151f1a1af586fc496aa016d4ace6d961f1c99741b9ca3fe1a64891",
       "challenge_id": "ac-07723",
       "length": 20,
       "ok": true,
       "work": 309
-    },
-    {
-      "certificate_hash": "sha256:f3fffc167713d6d6c6889b98a01b16ebf0bfa14ce7c010d8c81de3a7fd43afd1",
-      "challenge_id": "ac-09058",
-      "length": 20,
-      "ok": true,
-      "work": 305
     },
     {
       "certificate_hash": "sha256:eafcccd605265314317072d2b75c0439abdc3ba3173a4d1bd67974d51b712c4f",
@@ -612,6 +612,13 @@ Solution lines: 500. Bytes: 49328. sha256: `a5cee75b3d181b4b29236630ce783133d8e0
       "length": 22,
       "ok": true,
       "work": 353
+    },
+    {
+      "certificate_hash": "sha256:d302ef978ce7f917c869ee19f452af0bd218d72bf7492763afb98f6cf21a2a1f",
+      "challenge_id": "ac-04308",
+      "length": 23,
+      "ok": true,
+      "work": 330
     },
     {
       "certificate_hash": "sha256:693c0e21966788687558b73b0ce7ecd7e33c7fff9d3dd6c446dfcb2c3fc263e8",
@@ -640,13 +647,6 @@ Solution lines: 500. Bytes: 49328. sha256: `a5cee75b3d181b4b29236630ce783133d8e0
       "length": 24,
       "ok": true,
       "work": 386
-    },
-    {
-      "certificate_hash": "sha256:7cae4deab7c39ddc76d8c408ad229109e56c9260e5211becea6a5d77fe36f2a5",
-      "challenge_id": "ac-04308",
-      "length": 24,
-      "ok": true,
-      "work": 330
     },
     {
       "certificate_hash": "sha256:f0da9b048edc660a69509d46e471cfa7f0d62d2aa0cba98590c54134a9f6835e",
@@ -43778,7 +43778,7 @@ Solution lines: 230. Bytes: 2005668. sha256: `48cff1fea5522c348bf7a1a77fb61da617
 
 ## `submission/stable/part-01.txt`
 
-Solution lines: 500. Bytes: 52824. sha256: `d23474677485dc73e24f09dc0dae639be1a14a0523372c9de2b7f3191db6a070`. Exit code: 0.
+Solution lines: 500. Bytes: 52805. sha256: `be9e36a2853c618276345bbd205d14274d257053ddf0397d3729401cf6d0afa0`. Exit code: 0.
 
 ```json
 {
@@ -44261,6 +44261,13 @@ Solution lines: 500. Bytes: 52824. sha256: `d23474677485dc73e24f09dc0dae639be1a1
       "work": 254
     },
     {
+      "certificate_hash": "sha256:e2fffd19d36f46104e80c4249b381cfdb3e3dfe45107313c5334923e9129bf9e",
+      "challenge_id": "sac-09594",
+      "length": 17,
+      "ok": true,
+      "work": 170
+    },
+    {
       "certificate_hash": "sha256:f7bf22503f39ea13e4a3d33f568febc13516cb8b7990d3bb1d79af78d4ce0b2b",
       "challenge_id": "sac-00977",
       "length": 19,
@@ -44268,18 +44275,25 @@ Solution lines: 500. Bytes: 52824. sha256: `d23474677485dc73e24f09dc0dae639be1a1
       "work": 225
     },
     {
+      "certificate_hash": "sha256:176ec398e21b5344a98554c067652c04bf0d5eb997fd9a2cb62f3f4dc6913fd1",
+      "challenge_id": "sac-04359",
+      "length": 19,
+      "ok": true,
+      "work": 205
+    },
+    {
+      "certificate_hash": "sha256:10223ad06b6b16199900b47bc19e920a624798c7b5c049fd0cfcb453cb7a02be",
+      "challenge_id": "sac-08327",
+      "length": 19,
+      "ok": true,
+      "work": 202
+    },
+    {
       "certificate_hash": "sha256:e7550a7484960ac49a64e2a4d39a484e8f1e920e454557380647ea5739c75ece",
       "challenge_id": "sac-08580",
       "length": 19,
       "ok": true,
       "work": 253
-    },
-    {
-      "certificate_hash": "sha256:0b52d4f222b88a1797460797af81b6a0ce6a8c17cd3ab4073bc27eb2063b7d50",
-      "challenge_id": "sac-09594",
-      "length": 19,
-      "ok": true,
-      "work": 188
     },
     {
       "certificate_hash": "sha256:f5139217de6d878cb25850069abba8611c9a116ad1a71dcbbaf656d2d70f7381",
@@ -44296,13 +44310,6 @@ Solution lines: 500. Bytes: 52824. sha256: `d23474677485dc73e24f09dc0dae639be1a1
       "work": 257
     },
     {
-      "certificate_hash": "sha256:0c5fb32bdbc157647f87aec0d91678fb01a3564e6e8ad22244e6b19da1444689",
-      "challenge_id": "sac-04359",
-      "length": 20,
-      "ok": true,
-      "work": 176
-    },
-    {
       "certificate_hash": "sha256:811f8285dd3691f481324d8de7a3319aad97f2282662047ca8fc192fa6da6f37",
       "challenge_id": "sac-05896",
       "length": 20,
@@ -44315,13 +44322,6 @@ Solution lines: 500. Bytes: 52824. sha256: `d23474677485dc73e24f09dc0dae639be1a1
       "length": 20,
       "ok": true,
       "work": 311
-    },
-    {
-      "certificate_hash": "sha256:70522362dadff6ccacb48ead0674077b923e94d62b36b20df0a1a6a1eac54b1c",
-      "challenge_id": "sac-08327",
-      "length": 20,
-      "ok": true,
-      "work": 210
     },
     {
       "certificate_hash": "sha256:622b7e771d271757bb31a36126456ad907cd73725f15bac0c31dba70ca807f77",
@@ -44345,18 +44345,18 @@ Solution lines: 500. Bytes: 52824. sha256: `d23474677485dc73e24f09dc0dae639be1a1
       "work": 222
     },
     {
+      "certificate_hash": "sha256:59a24318d0adcc619d75a1bea2bbd8d114c117e47bebc8479a138afbb2d55901",
+      "challenge_id": "sac-09058",
+      "length": 21,
+      "ok": true,
+      "work": 299
+    },
+    {
       "certificate_hash": "sha256:661a15d0f817d4ac7521451b349c891df315e98c4b23219e2712bd9b38800421",
       "challenge_id": "sac-07723",
       "length": 22,
       "ok": true,
       "work": 310
-    },
-    {
-      "certificate_hash": "sha256:de81f54bac7cb6bfeff9d1a03dbca8e7101327195b9fc8f72f7a278370f72f30",
-      "challenge_id": "sac-09058",
-      "length": 22,
-      "ok": true,
-      "work": 306
     },
     {
       "certificate_hash": "sha256:969f7cd56964c48149411dcb4962627bad15feebcf79cf95d0b3e5d0ebf7071a",
@@ -44378,6 +44378,13 @@ Solution lines: 500. Bytes: 52824. sha256: `d23474677485dc73e24f09dc0dae639be1a1
       "length": 24,
       "ok": true,
       "work": 354
+    },
+    {
+      "certificate_hash": "sha256:a44f0b7bbc6ae77ddd54028ff50daeab2489534c8273ffd5c65177bb6a61abd4",
+      "challenge_id": "sac-04308",
+      "length": 25,
+      "ok": true,
+      "work": 331
     },
     {
       "certificate_hash": "sha256:c579ee41f11ee8c60c8e9a8e3fffb586c8c7e65f2a7f8ebaef47290c89fa26a2",
@@ -44406,13 +44413,6 @@ Solution lines: 500. Bytes: 52824. sha256: `d23474677485dc73e24f09dc0dae639be1a1
       "length": 26,
       "ok": true,
       "work": 387
-    },
-    {
-      "certificate_hash": "sha256:ced0a3c3bf1db77050635f892499c6e06ad9ef46dbf54614fd2ae39c529b5147",
-      "challenge_id": "sac-04308",
-      "length": 26,
-      "ok": true,
-      "work": 331
     },
     {
       "certificate_hash": "sha256:fc9d174c85858f18d6af7f9417371c0ac67e4116db2f1f949d883b6898c38270",
