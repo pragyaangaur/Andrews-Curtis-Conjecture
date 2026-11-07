@@ -378,7 +378,10 @@ static int search_exact(const State *init, int r, int8_t *path, int *plen, int *
     int rmax = r;
     for (int d = 1; d <= rmax && d < best; d++) {
         int32_t nn = 0;
-        int32_t capn = ncur * 16 + 64;
+        /* Start small and grow on demand. Pre-allocating a multiple of the
+         * frontier is what made a depth 7 breadth first search ask for ten
+         * gigabytes and get killed. */
+        int32_t capn = ncur + 1024;
         State *nxt = (State *)malloc((size_t)capn * sizeof(State));
         int32_t *nxtidx = (int32_t *)malloc((size_t)capn * 4);
         for (int32_t i = 0; i < ncur; i++) {
@@ -403,7 +406,13 @@ static int search_exact(const State *init, int r, int8_t *path, int *plen, int *
                     if (taillen >= 0) { memcpy(bestpath + f, tail, (size_t)taillen); bestlen = f + taillen; }
                     else { int32_t bi; memcpy(&bi, tail, 4); bestlen = f + backward(bi, bestpath + f); }
                 }
-                if (nn == capn) { capn *= 2; nxt = (State *)realloc(nxt, (size_t)capn * sizeof(State)); nxtidx = (int32_t *)realloc(nxtidx, (size_t)capn * 4); }
+                if (nn == capn) {
+                    capn = capn * 2;
+                    State *r1 = (State *)realloc(nxt, (size_t)capn * sizeof(State));
+                    int32_t *r2 = (int32_t *)realloc(nxtidx, (size_t)capn * 4);
+                    if (!r1 || !r2) { fprintf(stderr, "oom growing frontier at depth %d\n", d); exit(1); }
+                    nxt = r1; nxtidx = r2;
+                }
                 nxt[nn] = t; nxtidx[nn] = node; nn++;
             }
         }

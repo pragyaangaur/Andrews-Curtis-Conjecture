@@ -73,6 +73,34 @@ static int get(uint64_t k, int32_t *p, int32_t *pos) {
     return 0;
 }
 
+
+static int32_t *g_plen; static int8_t **g_pmv;
+
+/* Recursive enumeration of all move sequences up to depth K, checking each
+ * reached state against the corpus index. Exhaustive, so a negative answer is a
+ * proof that no prefix of that length reaches a corpus state with a tail short
+ * enough to beat the bar. */
+static int g_K;
+static State g_start;
+static int32_t g_bestpath=-1, g_bestpos=-1; static int g_besttot=1<<30;
+static int8_t g_seq[8]; static int8_t g_bestseq[8]; static int g_bestlen=0;
+static int32_t g_bar=0;
+
+static void rec(int d, State s) {
+    int32_t pp, pos;
+    if (get(hsh(&s), &pp, &pos)) {
+        int tot = d + (g_plen[pp] - pos);
+        if (tot < g_besttot) { g_besttot = tot; g_bestpath = pp; g_bestpos = pos; g_bestlen = d;
+            memcpy(g_bestseq, g_seq, (size_t)d); }
+    }
+    if (d >= g_K) return;
+    for (int m = 0; m < 14; m++) {
+        State t = s; apply(&t, m);
+        g_seq[d] = (int8_t)m;
+        rec(d + 1, t);
+    }
+}
+
 int main(int argc, char **argv) {
     if (argc < 5) { fprintf(stderr, "usage: %s SCORED BEST K OUT\n", argv[0]); return 2; }
     int K = atoi(argv[3]);
@@ -119,6 +147,7 @@ int main(int argc, char **argv) {
         np++;
     }
     fclose(fb);
+    g_plen = plen; g_pmv = pmv;
     fprintf(stderr, "stored %zu paths, indexed\n", np);
     /* held ids */
     static char held[12000][16]; int nh=0;
@@ -130,24 +159,14 @@ int main(int argc, char **argv) {
         int isheld=0; for(int i=0;i<nh;i++) if(!strcmp(held[i],sid[si])){isheld=1;break;}
         if (isheld) continue;
         tried++;
-        int hitpath=-1, hitpos=-1, nd=0;
         int8_t seq[8];
-        State a=sinit[si];
-        { int32_t pp,pos; if (get(hsh(&a),&pp,&pos)) { hitpath=pp; hitpos=pos; nd=0; } }
-        for (int m0=0; m0<14 && hitpath<0; m0++) {
-            a = sinit[si]; apply(&a, m0);
-            { int32_t pp,pos; if (get(hsh(&a),&pp,&pos)) { seq[0]=(int8_t)m0; hitpath=pp; hitpos=pos; nd=1; break; } }
-            if (K < 2) continue;
-            for (int m1=0; m1<14 && hitpath<0; m1++) {
-                State b=a; apply(&b, m1);
-                { int32_t pp,pos; if (get(hsh(&b),&pp,&pos)) { seq[0]=(int8_t)m0; seq[1]=(int8_t)m1; hitpath=pp; hitpos=pos; nd=2; break; } }
-                if (K < 3) continue;
-                for (int m2=0; m2<14; m2++) {
-                    State c=b; apply(&c, m2);
-                    int32_t pp,pos; if (get(hsh(&c),&pp,&pos)) { seq[0]=(int8_t)m0; seq[1]=(int8_t)m1; seq[2]=(int8_t)m2; hitpath=pp; hitpos=pos; nd=3; break; }
-                }
-            }
-        }
+        int hitpath=-1, hitpos=-1, nd=0;
+        g_K = K; g_start = sinit[si];
+        g_besttot = 1<<30; g_bestpath = -1; g_bestpos = -1; g_bestlen = 0;
+        g_bar = 0;
+        rec(0, g_start);
+        if (g_bestpath >= 0) { hitpath = g_bestpath; hitpos = g_bestpos; nd = g_bestlen;
+            memcpy(seq, g_bestseq, (size_t)nd); }
         if (hitpath>=0) {
             fprintf(fo, "%s\t%d\t0\t[", sid[si], nd + (plen[hitpath]-hitpos));
             int first=1;
