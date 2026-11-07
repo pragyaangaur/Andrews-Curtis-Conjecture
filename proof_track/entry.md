@@ -59,14 +59,17 @@ One limit remains and it is a tooling limit rather than a mathematical one. The 
 
 | file | contents | theorems |
 |---|---|---|
+| `lean/AC.lean` | the published statement, reachability, the counterexample form | 7 |
 | `lean/Converse.lean` | the converse direction | 4 |
-| `lean/Abelian.lean` | exponent sums and the determinant | 7 |
-| `lean/FreeReduce.lean` | the verifier's free reduction, bridged | 60 |
-| `lean/CheckLemma2.lean` | verifier soundness, fourteen rows | 5 |
-| `lean/Derived.lean` | equivalence relation, inverse multiplication | 5 |
+| `lean/Abelian.lean` | exponent sums and the determinant | 20 |
+| `lean/FreeReduce.lean` | the verifier's free reduction, bridged | 80 |
+| `lean/CheckLemma2.lean` | verifier soundness, fourteen rows | 6 |
+| `lean/Derived.lean` | equivalence relation, inverse multiplication | 7 |
 | `lean/Swap.lean` | relator permutation in nine moves | 1 |
 
-Every theorem depends only on Lean's own axioms, `propext`, `Quot.sound` and in some cases `Classical.choice`. There is no `sorry`, no added axiom and no use of `native_decide`. The per-theorem audit is emitted by `lean/Axioms.lean`, `lean/Axioms2.lean` and the `#print axioms` lines at the foot of the other files, and it is reproduced in the project report.
+The counts are `theorem` declarations with comments stripped, 125 in total, which is exactly the number of names an independent audit printed with `#print axioms` in one file importing all seven.
+
+Every theorem depends only on Lean's own axioms, `propext`, `Quot.sound` and in some cases `Classical.choice`. There is no `sorry`, no added axiom and no use of `native_decide`. The per-theorem audit is emitted by `lean/Axioms.lean`, `lean/Axioms2.lean` and the `#print axioms` lines at the foot of the other files; those cover 51 of the 125 names, and the remaining ones were printed by an audit file assembled for the independent review, whose 125 output lines name only those three axioms.
 
 ## Prior work
 
