@@ -1,0 +1,4 @@
+EXHAUSTED gconj 0 cap 28 slack 8 states 1726856 depth 81
+      971.11 real      1659.02 user         9.05 sys
+EXHAUSTED gconj 0 cap 30 slack 8 states 13577213 depth 106
+     2975.61 real     11711.37 user        51.94 sys
