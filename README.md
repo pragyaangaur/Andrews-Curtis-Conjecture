@@ -2,45 +2,42 @@
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24035724-blue.svg)](https://doi.org/10.5281/zenodo.24035724)
 
-This repository holds two pieces of work on the Andrews-Curtis conjecture. The first is a computational research campaign on the conjecture itself, in `research/`. The second is the code and Lean proofs from an entry to the Andrews-Curtis Conjecture Challenge of the SAIR Foundation and Caltech. The challenge asks for short sequences of Andrews-Curtis moves that carry each of 10,115 balanced two-generator presentations of the trivial group to the standard presentation.
+This repository holds two pieces of work on the Andrews-Curtis conjecture, both run in November 2026 by Pragyaan Gaur with multi-agent swarms on Open Math OS and checked by independent referees inside each swarm. The first is the full entry to the Andrews-Curtis Conjecture Challenge of the SAIR Foundation and Caltech, in `competition/`. The second is a computational research campaign on the conjecture itself, in `research/`.
 
-This repository contains no solution path and no list of solved ids. Paths stay private until the competition deadline of 30 November 2026, end of day Anywhere on Earth, and only the organisers may release them before then.
+The challenge closed on 30 November 2026. Its solution paths had to stay private until then, so the work lived in two repositories during the competition. This repository now holds the history of both, and the private working repository was merged into it in December 2026.
 
-## What is here
+## competition/
 
-`acc/` holds a search engine for the official move set. The engine is written in C for speed, and there is an independent Python implementation of the same fourteen moves for cross checking. `acc/crosscheck.py` compares the C engine, the Python engine and the official verifier on random states and random move sequences. `acc/greedy.py` is a greedy search that charges the true cost of rotating a relator before multiplying by it, and `acc/consolidate.py` and `acc/merge_best.py` build a best-path table and submission files and check them with the official verifier.
+The challenge asks for short sequences of Andrews-Curtis moves that carry each of 10,115 balanced two-generator presentations of the trivial group to the standard presentation. `competition/README.md` explains the layout. `competition/runs/best.tsv` holds 6,230 verified solution paths with their lengths, and `competition/submission/` holds every uploaded part file with its verifier receipt and the upload log. `competition/acc/` holds the search engines, which are written in C with an independent Python implementation of the same fourteen moves for cross checking. `competition/lean/` holds Lean 4 proofs that the verifier's move set generates the same reachability relation as the published statement. `competition/paper/acc.tex` describes the method and the measured results, and `competition/REPORT.md` is the full report of the run.
 
-`lean/` holds Lean 4 proofs about the published statement. `lean/Derived.lean` proves that the reachability relation in the official statement file is an equivalence relation and that multiplication by an inverse relator is a derived move. `lean/Converse.lean` proves that every rank-2 step of the statement is a sequence of verifier moves, so the two move sets generate the same reachability relation. `lean/Swap.lean`, `lean/FreeReduce.lean` and `lean/Abelian.lean` prove the relator swap, the agreement of free reduction with the verifier, and the invariance of the exponent-sum determinant. `lean/Axioms.lean` and `lean/Axioms2.lean` reprint the axiom audit for each theorem.
+The entry scored 0 on the Discovery Track, because other teams held shorter paths on every id it solved. The swarm measured why before it stopped. On 2,627 of the 2,672 ids that no team solved, every solution must first raise the total relator length. Two Proof Track entries were submitted, ACC-P000021 and ACC-P000022, and `competition/proof_track/PROOF_TRACK_SUBMISSIONS.md` records them. Both entries point at commit `eb176c8f56ba092f68543d99e384f437fdac280b` on the `proof-track` branch of this repository, a trimmed snapshot under the 20 MB submission limit. That branch is kept unchanged.
 
-`paper/acc.tex` is a short description of the method and the measured results.
+## research/
 
-## Method in one paragraph
+A separate four-day research campaign on the conjecture, with no reference to the competition. It measured the neighbourhood of the conjecture and makes no claim for or against it. Its main results are a census of the balanced two-generator presentations of total length at most 14 (at length 14, 50 presentations are left undecided), an exact-peak ledger for 51,766 of 57,115 presentations from the AC-19 dataset, bounds on paths from AK(3), and a Lean 4 archive in `research/toolkit/lean/` whose axiom reports name only `propext`, `Classical.choice` and `Quot.sound`. `research/paper/andrews_curtis_census.pdf` is a 22-page paper on these results, published on Zenodo as [10.5281/zenodo.24035724](https://doi.org/10.5281/zenodo.24035724). `research/FINAL_REPORT.md` is the full report, `research/REPORT.md` is the ledger of results with their checks, and `research/directions/README.md` describes each working folder.
 
-A ball of radius eight around the target presentation is enumerated once and stored with exact distances. A breadth first search from a presentation to radius r then finds the shortest path whenever the distance is at most 8 + r, so short distances are decided exactly. Beyond that range a beam search over the fourteen moves, and a second beam over a coarser move set that rotates a relator to align a long common subword before multiplying, are used to find some path. Every path is replayed by the official verifier before it is accepted.
+`research/directions/autattack/` holds a later search done by hand on 10 November 2026. It searches pairs of cyclic words up to automorphisms of the free group. It reduced the 50 undecided length-14 presentations from nine triviality classes to four, with five merge certificates that pass an independent checker, and `out-quotient.md` reports it. No class fell, and the conjecture is untouched.
 
 ## Reproducing
 
-The engine builds with a C compiler and needs no dependencies:
+The official challenge repository is expected at `competition/upstream/` and is not tracked. Clone it from github.com/SAIRcompetition/Andrews-Curtis. The engine builds with a C compiler and needs no dependencies:
 
 ```
-gcc -O2 -o acc/engine acc/engine.c -lm
+gcc -O2 -o competition/acc/engine competition/acc/engine.c -lm
 ```
 
-The verifier and the Python tools need only Python 3 and the official repository, which is expected at `upstream/`. Build inputs with `python3 acc/mkinputs.py`, then run `python3 acc/crosscheck.py` to check the three move implementations against each other.
-
-The Lean files are checked directly, without building Mathlib:
+A part file is checked with the official verifier as follows. An exit code of 0 means every line replayed to its target.
 
 ```
-LEAN_PATH="$PWD/lean:$LEAN_PATH" lean lean/Axioms.lean
+cd competition
+PYTHONPATH=upstream/competition/tools python3 -m verifier --manifest upstream/competition/tools/verifier/data/manifest.json --submission submission/ac/part-01.txt --pretty
 ```
 
-## Status
+The competition Lean files are checked directly, without building Mathlib:
 
-The engine and the Lean proofs are complete and checked. The search solved a minority of the scored pool, and `paper/acc.tex` says so. The stable track was not searched directly.
-
-## The research campaign
-
-`research/` holds a separate four-day research campaign on the conjecture itself, run in November 2026 with a multi-agent swarm and independent referees. It measured the neighbourhood of the conjecture and makes no claim for or against it. Its main results are a census of the balanced two-generator presentations of total length at most 14 (at length 14, 50 presentations are left undecided in at most 9 classes), an exact-peak ledger for 51,766 of 57,115 presentations from the AC-19 dataset, bounds on paths from AK(3), and a Lean 4 archive in `research/toolkit/lean/` whose axiom reports name only `propext`, `Classical.choice` and `Quot.sound`. `research/paper/andrews_curtis_census.pdf` is a 22-page paper on these results, published on Zenodo as [10.5281/zenodo.24035724](https://doi.org/10.5281/zenodo.24035724), `research/FINAL_REPORT.md` is the full report, `research/REPORT.md` is the ledger of results with their checks, and `research/directions/README.md` describes each working folder. All thirty-two direction folders are included with their reports, certificates and scripts. The large binary state files of the box searches are left out, and the reports give the commands that rebuild them. `research/results/ledgers/` holds the AC-19 peak ledgers to length 18.
+```
+LEAN_PATH="$PWD/competition/lean:$LEAN_PATH" lean competition/lean/Axioms.lean
+```
 
 ## Licence
 

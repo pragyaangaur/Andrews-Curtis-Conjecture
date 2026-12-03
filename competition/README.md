@@ -1,6 +1,6 @@
-# ACC-Discovery-Private
+# Competition entry
 
-This is the private working repository for an entry to the Andrews-Curtis Conjecture Challenge of the SAIR Foundation and Caltech. It holds the solution paths, the submission files and the full report, so it must stay private until the competition deadline of 30 November 2026, end of day Anywhere on Earth. The public repository Andrews-Curtis-Swarm holds the code, the Lean proofs and the paper, with no paths and no list of solved ids.
+This folder is the full working record of an entry to the Andrews-Curtis Conjecture Challenge of the SAIR Foundation and Caltech. It holds the solution paths, the submission files and the full report. It was kept in a private repository until the competition closed on 30 November 2026, end of day Anywhere on Earth, and was merged into this public repository in December 2026.
 
 ## Layout
 
@@ -20,4 +20,4 @@ An exit code of 0 means every line replayed to its target.
 
 ## Publishing
 
-`submission/PUSH_PLAN.md` lists which files may be made public and when. After 1 December 2026 the paths can be released as a public benchmark.
+`submission/PUSH_PLAN.md` records which files were public during the competition. Everything here is public since December 2026.
