@@ -1,0 +1,8 @@
+idset	method	n	solved	solve_rate	median_path_length	cpu_seconds	seconds_per_id
+train424	greedy	424	268	63.2%	24.0	0.1	0.000
+train424	beam-w32-s6-b60	424	378	89.2%	27.0	3.5	0.008
+train424	beam-w64-s10-b100	424	423	99.8%	28.0	11.1	0.026
+train424	beam-w128-s14-b160	424	424	100.0%	28.5	20.1	0.047
+sample200	greedy	200	0	0.0%	-	0.2	0.001
+sample200	beam-w64-s10-b100	200	3	1.5%	642.5	69.6	0.348
+sample200	beam-w128-s14-b160	200	26	13.0%	642.5	567.4	2.837

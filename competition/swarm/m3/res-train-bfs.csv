@@ -1,0 +1,425 @@
+method,id,solved,seconds,path_length,expanded,generated,min_total,reason
+bfs-total,ms-train-0001,yes,0.000,5,10,101,2,solved
+bfs-total,ms-train-0002,yes,0.000,6,11,113,2,solved
+bfs-total,ms-train-0003,yes,0.000,7,12,125,2,solved
+bfs-total,ms-train-0004,yes,0.000,8,13,137,2,solved
+bfs-total,ms-train-0005,yes,0.000,9,14,149,2,solved
+bfs-total,ms-train-0006,yes,0.000,10,15,161,2,solved
+bfs-total,ms-train-0007,yes,0.000,11,16,173,2,solved
+bfs-total,ms-train-0008,yes,0.000,6,15,147,2,solved
+bfs-total,ms-train-0009,yes,0.000,9,34,298,2,solved
+bfs-total,ms-train-0010,yes,0.000,10,35,310,2,solved
+bfs-total,ms-train-0011,yes,0.000,11,36,322,2,solved
+bfs-total,ms-train-0012,yes,0.000,12,37,334,2,solved
+bfs-total,ms-train-0013,yes,0.000,13,38,346,2,solved
+bfs-total,ms-train-0014,yes,0.000,14,39,358,2,solved
+bfs-total,ms-train-0015,yes,0.000,6,21,189,2,solved
+bfs-total,ms-train-0016,yes,0.000,8,33,320,2,solved
+bfs-total,ms-train-0017,yes,0.000,10,30,296,2,solved
+bfs-total,ms-train-0018,yes,0.000,13,57,544,2,solved
+bfs-total,ms-train-0019,yes,0.000,14,48,494,2,solved
+bfs-total,ms-train-0020,yes,0.000,15,60,583,2,solved
+bfs-total,ms-train-0021,yes,0.010,16,61,596,2,solved
+bfs-total,ms-train-0022,yes,0.000,6,14,144,2,solved
+bfs-total,ms-train-0023,yes,0.000,7,15,155,2,solved
+bfs-total,ms-train-0024,yes,0.000,8,16,168,2,solved
+bfs-total,ms-train-0025,yes,0.000,9,17,181,2,solved
+bfs-total,ms-train-0026,yes,0.000,10,18,194,2,solved
+bfs-total,ms-train-0027,yes,0.000,11,19,207,2,solved
+bfs-total,ms-train-0028,yes,0.000,12,20,220,2,solved
+bfs-total,ms-train-0029,yes,0.000,8,22,224,2,solved
+bfs-total,ms-train-0030,yes,0.000,7,54,379,2,solved
+bfs-total,ms-train-0031,yes,0.000,10,26,245,2,solved
+bfs-total,ms-train-0032,yes,0.000,13,25,283,2,solved
+bfs-total,ms-train-0033,yes,0.009,11,63,486,2,solved
+bfs-total,ms-train-0034,yes,0.001,14,77,707,2,solved
+bfs-total,ms-train-0035,yes,0.001,15,86,808,2,solved
+bfs-total,ms-train-0036,yes,0.000,7,12,141,2,solved
+bfs-total,ms-train-0037,yes,0.000,7,11,131,2,solved
+bfs-total,ms-train-0038,yes,0.000,8,12,143,2,solved
+bfs-total,ms-train-0039,yes,0.000,9,13,156,2,solved
+bfs-total,ms-train-0040,yes,0.000,10,14,169,2,solved
+bfs-total,ms-train-0041,yes,0.000,11,15,182,2,solved
+bfs-total,ms-train-0042,yes,0.000,12,16,195,2,solved
+bfs-total,ms-train-0043,yes,0.000,8,17,194,2,solved
+bfs-total,ms-train-0044,yes,0.009,9,25,271,2,solved
+bfs-total,ms-train-0045,yes,0.000,8,12,143,2,solved
+bfs-total,ms-train-0046,yes,0.000,9,13,155,2,solved
+bfs-total,ms-train-0047,yes,0.000,10,14,168,2,solved
+bfs-total,ms-train-0048,yes,0.000,11,15,181,2,solved
+bfs-total,ms-train-0049,yes,0.000,12,16,194,2,solved
+bfs-total,ms-train-0050,yes,0.000,9,34,341,2,solved
+bfs-total,ms-train-0051,yes,0.051,17,1433,12368,2,solved
+bfs-total,ms-train-0052,no,1.906,0,35908,300001,12,open exhausted
+bfs-total,ms-train-0053,no,1.885,0,36269,300001,15,open exhausted
+bfs-total,ms-train-0054,yes,0.001,12,96,916,2,solved
+bfs-total,ms-train-0055,yes,0.007,10,29,300,2,solved
+bfs-total,ms-train-0056,yes,0.001,12,159,1351,2,solved
+bfs-total,ms-train-0057,yes,0.000,9,30,312,2,solved
+bfs-total,ms-train-0058,yes,0.000,9,54,426,2,solved
+bfs-total,ms-train-0059,yes,0.000,11,31,287,2,solved
+bfs-total,ms-train-0060,yes,0.000,14,29,323,2,solved
+bfs-total,ms-train-0061,yes,0.012,16,51,559,2,solved
+bfs-total,ms-train-0062,yes,0.000,13,63,533,2,solved
+bfs-total,ms-train-0063,yes,0.000,8,53,420,2,solved
+bfs-total,ms-train-0064,yes,0.031,15,824,7375,2,solved
+bfs-total,ms-train-0065,no,1.961,0,35868,300001,12,open exhausted
+bfs-total,ms-train-0066,no,1.891,0,35825,300001,15,open exhausted
+bfs-total,ms-train-0067,yes,0.001,9,65,575,2,solved
+bfs-total,ms-train-0068,yes,0.067,19,1882,16347,2,solved
+bfs-total,ms-train-0069,yes,0.181,22,4334,35891,2,solved
+bfs-total,ms-train-0070,yes,0.001,8,61,517,2,solved
+bfs-total,ms-train-0071,yes,0.187,19,4102,35785,2,solved
+bfs-total,ms-train-0072,no,1.964,0,35697,300001,13,open exhausted
+bfs-total,ms-train-0073,yes,0.000,9,28,271,2,solved
+bfs-total,ms-train-0074,yes,0.760,21,15255,130877,2,solved
+bfs-total,ms-train-0075,yes,0.001,13,167,1412,2,solved
+bfs-total,ms-train-0076,yes,0.000,10,29,318,2,solved
+bfs-total,ms-train-0077,no,2.014,0,35478,300001,13,open exhausted
+bfs-total,ms-train-0078,yes,0.000,9,37,359,2,solved
+bfs-total,ms-train-0079,yes,0.622,22,13409,114042,2,solved
+bfs-total,ms-train-0080,yes,0.022,15,409,3648,2,solved
+bfs-total,ms-train-0081,yes,0.000,8,29,258,2,solved
+bfs-total,ms-train-0082,yes,0.049,17,1404,12095,2,solved
+bfs-total,ms-train-0083,yes,0.035,19,1024,9055,2,solved
+bfs-total,ms-train-0084,yes,0.000,12,60,607,2,solved
+bfs-total,ms-train-0085,yes,0.983,19,19744,167470,2,solved
+bfs-total,ms-train-0086,yes,0.059,17,1837,16269,2,solved
+bfs-total,ms-train-0087,yes,0.000,11,37,388,2,solved
+bfs-total,ms-train-0088,yes,0.010,14,226,2139,2,solved
+bfs-total,ms-train-0089,yes,0.000,12,38,344,2,solved
+bfs-total,ms-train-0090,yes,0.323,18,7178,62248,2,solved
+bfs-total,ms-train-0091,yes,0.015,14,183,1711,2,solved
+bfs-total,ms-train-0092,yes,0.001,11,77,730,2,solved
+bfs-total,ms-train-0093,no,1.924,0,35522,300001,13,open exhausted
+bfs-total,ms-train-0094,yes,0.000,10,31,282,2,solved
+bfs-total,ms-train-0095,yes,0.026,17,936,8587,2,solved
+bfs-total,ms-train-0096,yes,0.002,12,252,2421,2,solved
+bfs-total,ms-train-0097,yes,0.001,12,79,798,2,solved
+bfs-total,ms-train-0098,yes,0.001,10,70,727,2,solved
+bfs-total,ms-train-0099,yes,0.001,10,66,515,2,solved
+bfs-total,ms-train-0100,yes,0.000,13,48,383,2,solved
+bfs-total,ms-train-0101,yes,0.010,18,270,2326,2,solved
+bfs-total,ms-train-0102,yes,0.001,17,71,741,2,solved
+bfs-total,ms-train-0103,yes,0.001,9,70,721,2,solved
+bfs-total,ms-train-0104,yes,0.000,10,40,428,2,solved
+bfs-total,ms-train-0105,yes,0.000,10,27,298,2,solved
+bfs-total,ms-train-0106,yes,0.000,9,13,154,2,solved
+bfs-total,ms-train-0107,yes,0.000,10,14,166,2,solved
+bfs-total,ms-train-0108,yes,0.000,11,15,179,2,solved
+bfs-total,ms-train-0109,yes,0.000,12,16,192,2,solved
+bfs-total,ms-train-0110,yes,0.000,9,24,259,2,solved
+bfs-total,ms-train-0111,yes,1.661,21,34460,292805,2,solved
+bfs-total,ms-train-0112,yes,0.012,15,487,4482,2,solved
+bfs-total,ms-train-0113,yes,0.000,11,52,514,2,solved
+bfs-total,ms-train-0114,yes,0.010,7,15,153,2,solved
+bfs-total,ms-train-0115,yes,0.400,22,9195,76717,2,solved
+bfs-total,ms-train-0116,yes,0.826,24,17891,150935,2,solved
+bfs-total,ms-train-0117,yes,0.000,9,37,322,2,solved
+bfs-total,ms-train-0118,yes,0.106,20,2682,23446,2,solved
+bfs-total,ms-train-0119,yes,0.032,21,935,8489,2,solved
+bfs-total,ms-train-0120,yes,0.001,13,77,743,2,solved
+bfs-total,ms-train-0121,no,1.829,0,35683,300001,13,open exhausted
+bfs-total,ms-train-0122,yes,0.036,16,1115,9799,2,solved
+bfs-total,ms-train-0123,yes,0.000,9,17,182,2,solved
+bfs-total,ms-train-0124,no,1.833,0,35609,300001,11,open exhausted
+bfs-total,ms-train-0125,yes,0.803,24,17312,145306,2,solved
+bfs-total,ms-train-0126,yes,0.000,9,29,308,2,solved
+bfs-total,ms-train-0127,yes,0.000,11,36,320,2,solved
+bfs-total,ms-train-0128,yes,0.173,21,4312,35869,2,solved
+bfs-total,ms-train-0129,yes,0.141,23,3746,29783,2,solved
+bfs-total,ms-train-0130,no,1.865,0,36645,300001,12,open exhausted
+bfs-total,ms-train-0131,no,1.855,0,36331,300001,16,open exhausted
+bfs-total,ms-train-0132,yes,0.000,9,38,368,2,solved
+bfs-total,ms-train-0133,yes,0.117,19,2895,25550,2,solved
+bfs-total,ms-train-0134,yes,0.012,20,518,4846,2,solved
+bfs-total,ms-train-0135,yes,0.000,6,11,113,2,solved
+bfs-total,ms-train-0136,yes,0.047,17,1213,11102,2,solved
+bfs-total,ms-train-0137,yes,0.023,16,557,4952,2,solved
+bfs-total,ms-train-0138,yes,0.000,11,34,345,2,solved
+bfs-total,ms-train-0139,yes,0.001,12,94,925,2,solved
+bfs-total,ms-train-0140,yes,0.000,12,37,333,2,solved
+bfs-total,ms-train-0141,no,1.920,0,36396,300001,10,open exhausted
+bfs-total,ms-train-0142,yes,0.022,16,595,5467,2,solved
+bfs-total,ms-train-0143,yes,0.008,16,352,3263,2,solved
+bfs-total,ms-train-0144,yes,0.008,13,126,1276,2,solved
+bfs-total,ms-train-0145,yes,0.002,11,294,2831,2,solved
+bfs-total,ms-train-0146,yes,0.009,11,78,604,2,solved
+bfs-total,ms-train-0147,yes,0.000,14,55,432,2,solved
+bfs-total,ms-train-0148,yes,0.014,20,492,4301,2,solved
+bfs-total,ms-train-0149,yes,0.022,16,689,6212,2,solved
+bfs-total,ms-train-0150,yes,0.011,12,70,664,2,solved
+bfs-total,ms-train-0151,yes,0.000,7,16,159,2,solved
+bfs-total,ms-train-0152,yes,0.693,20,15468,131777,2,solved
+bfs-total,ms-train-0153,yes,0.011,13,55,561,2,solved
+bfs-total,ms-train-0154,yes,0.000,12,59,584,2,solved
+bfs-total,ms-train-0155,no,1.906,0,37168,300001,11,open exhausted
+bfs-total,ms-train-0156,yes,0.000,10,33,329,2,solved
+bfs-total,ms-train-0157,no,1.900,0,35889,300001,11,open exhausted
+bfs-total,ms-train-0158,yes,0.003,13,126,1175,2,solved
+bfs-total,ms-train-0159,no,1.853,0,35622,300001,11,open exhausted
+bfs-total,ms-train-0160,yes,0.000,6,11,117,2,solved
+bfs-total,ms-train-0161,yes,1.073,21,22179,187264,2,solved
+bfs-total,ms-train-0162,yes,0.789,22,17041,142210,2,solved
+bfs-total,ms-train-0163,yes,0.023,15,495,4457,2,solved
+bfs-total,ms-train-0164,yes,0.000,10,61,461,2,solved
+bfs-total,ms-train-0165,yes,0.001,10,81,814,2,solved
+bfs-total,ms-train-0166,yes,0.043,18,977,8890,2,solved
+bfs-total,ms-train-0167,yes,0.000,8,17,176,2,solved
+bfs-total,ms-train-0168,yes,0.059,18,1691,15392,2,solved
+bfs-total,ms-train-0169,yes,0.850,18,18600,157678,2,solved
+bfs-total,ms-train-0170,yes,0.056,18,1472,12777,2,solved
+bfs-total,ms-train-0171,yes,0.152,19,3851,33209,2,solved
+bfs-total,ms-train-0172,yes,0.002,14,213,1926,2,solved
+bfs-total,ms-train-0173,no,1.861,0,35467,300001,11,open exhausted
+bfs-total,ms-train-0174,yes,0.011,12,77,803,2,solved
+bfs-total,ms-train-0175,no,1.967,0,35424,300001,11,open exhausted
+bfs-total,ms-train-0176,yes,0.012,15,242,2277,2,solved
+bfs-total,ms-train-0177,yes,0.399,20,9408,80540,2,solved
+bfs-total,ms-train-0178,yes,0.001,12,54,468,2,solved
+bfs-total,ms-train-0179,yes,1.382,21,28958,244183,2,solved
+bfs-total,ms-train-0180,yes,0.001,12,54,538,2,solved
+bfs-total,ms-train-0181,yes,0.000,7,12,130,2,solved
+bfs-total,ms-train-0182,yes,0.000,9,29,304,2,solved
+bfs-total,ms-train-0183,yes,0.014,16,449,4067,2,solved
+bfs-total,ms-train-0184,yes,0.000,11,42,431,2,solved
+bfs-total,ms-train-0185,yes,0.001,11,101,947,2,solved
+bfs-total,ms-train-0186,yes,0.206,23,4959,40513,2,solved
+bfs-total,ms-train-0187,yes,0.101,23,2455,20190,2,solved
+bfs-total,ms-train-0188,no,1.882,0,37076,300001,12,open exhausted
+bfs-total,ms-train-0189,no,1.752,0,37341,300001,16,open exhausted
+bfs-total,ms-train-0190,yes,0.000,9,31,304,2,solved
+bfs-total,ms-train-0191,no,1.810,0,35806,300001,11,open exhausted
+bfs-total,ms-train-0192,yes,0.000,11,29,302,2,solved
+bfs-total,ms-train-0193,no,1.929,0,35636,300001,11,open exhausted
+bfs-total,ms-train-0194,yes,0.820,24,18646,156800,2,solved
+bfs-total,ms-train-0195,yes,0.011,10,166,1621,2,solved
+bfs-total,ms-train-0196,yes,0.001,11,91,945,2,solved
+bfs-total,ms-train-0197,yes,0.001,12,105,1087,2,solved
+bfs-total,ms-train-0198,yes,0.006,11,37,413,2,solved
+bfs-total,ms-train-0199,yes,0.000,10,14,165,2,solved
+bfs-total,ms-train-0200,yes,0.000,11,15,177,2,solved
+bfs-total,ms-train-0201,yes,0.000,12,16,190,2,solved
+bfs-total,ms-train-0202,yes,0.000,11,44,456,2,solved
+bfs-total,ms-train-0203,no,1.927,0,35780,300001,13,open exhausted
+bfs-total,ms-train-0204,yes,0.000,9,34,343,2,solved
+bfs-total,ms-train-0205,yes,0.010,12,108,974,2,solved
+bfs-total,ms-train-0206,yes,0.001,13,81,799,2,solved
+bfs-total,ms-train-0207,yes,0.001,14,146,1441,2,solved
+bfs-total,ms-train-0208,yes,0.060,17,1718,14979,2,solved
+bfs-total,ms-train-0209,yes,0.004,14,94,890,2,solved
+bfs-total,ms-train-0210,yes,0.020,14,596,5507,2,solved
+bfs-total,ms-train-0211,yes,0.000,12,58,592,2,solved
+bfs-total,ms-train-0212,yes,0.023,15,605,5554,2,solved
+bfs-total,ms-train-0213,yes,0.001,12,67,578,2,solved
+bfs-total,ms-train-0214,yes,0.143,18,4075,35652,2,solved
+bfs-total,ms-train-0215,yes,0.001,13,79,800,2,solved
+bfs-total,ms-train-0216,yes,1.326,20,28982,244451,2,solved
+bfs-total,ms-train-0217,yes,0.011,16,451,4079,2,solved
+bfs-total,ms-train-0218,yes,0.000,9,37,317,2,solved
+bfs-total,ms-train-0219,yes,0.016,18,516,4757,2,solved
+bfs-total,ms-train-0220,yes,0.004,14,87,879,2,solved
+bfs-total,ms-train-0221,yes,0.000,13,60,618,2,solved
+bfs-total,ms-train-0222,yes,0.041,17,1523,13604,2,solved
+bfs-total,ms-train-0223,yes,0.000,12,39,405,2,solved
+bfs-total,ms-train-0224,yes,0.840,22,19562,165317,2,solved
+bfs-total,ms-train-0225,no,1.699,0,35595,300001,12,open exhausted
+bfs-total,ms-train-0226,yes,0.005,15,236,2083,2,solved
+bfs-total,ms-train-0227,yes,0.000,10,29,284,2,solved
+bfs-total,ms-train-0228,yes,0.210,20,5148,43045,2,solved
+bfs-total,ms-train-0229,yes,0.045,22,1310,11667,2,solved
+bfs-total,ms-train-0230,yes,0.010,15,436,3940,2,solved
+bfs-total,ms-train-0231,yes,0.002,12,199,1744,2,solved
+bfs-total,ms-train-0232,yes,0.001,13,88,748,2,solved
+bfs-total,ms-train-0233,no,1.721,0,35612,300001,13,open exhausted
+bfs-total,ms-train-0234,yes,0.000,10,35,353,2,solved
+bfs-total,ms-train-0235,yes,0.001,11,78,629,2,solved
+bfs-total,ms-train-0236,no,1.693,0,36981,300001,10,open exhausted
+bfs-total,ms-train-0237,no,1.624,0,35648,300001,13,open exhausted
+bfs-total,ms-train-0238,yes,0.260,21,7524,64702,2,solved
+bfs-total,ms-train-0239,yes,0.012,13,302,2919,2,solved
+bfs-total,ms-train-0240,no,1.699,0,35798,300001,12,open exhausted
+bfs-total,ms-train-0241,yes,0.024,17,703,6602,2,solved
+bfs-total,ms-train-0242,yes,0.001,13,68,578,2,solved
+bfs-total,ms-train-0243,yes,0.007,16,243,2220,2,solved
+bfs-total,ms-train-0244,yes,0.003,15,180,1820,2,solved
+bfs-total,ms-train-0245,no,1.813,0,35555,300001,12,open exhausted
+bfs-total,ms-train-0246,yes,0.003,14,89,904,2,solved
+bfs-total,ms-train-0247,yes,0.983,19,22324,188642,2,solved
+bfs-total,ms-train-0248,yes,0.001,12,61,508,2,solved
+bfs-total,ms-train-0249,yes,0.000,11,56,542,2,solved
+bfs-total,ms-train-0250,yes,0.000,13,39,357,2,solved
+bfs-total,ms-train-0251,no,1.891,0,37268,300001,13,open exhausted
+bfs-total,ms-train-0252,yes,0.923,21,20127,169417,2,solved
+bfs-total,ms-train-0253,no,1.729,0,35831,300001,13,open exhausted
+bfs-total,ms-train-0254,yes,0.009,16,84,730,2,solved
+bfs-total,ms-train-0255,yes,0.104,19,2702,23705,2,solved
+bfs-total,ms-train-0256,no,1.819,0,35871,300001,11,open exhausted
+bfs-total,ms-train-0257,yes,0.000,14,40,370,2,solved
+bfs-total,ms-train-0258,yes,0.008,9,30,299,2,solved
+bfs-total,ms-train-0259,yes,0.001,9,69,567,2,solved
+bfs-total,ms-train-0260,yes,0.008,16,322,3050,2,solved
+bfs-total,ms-train-0261,no,1.772,0,35981,300001,2,open exhausted
+bfs-total,ms-train-0262,yes,0.002,14,187,1612,2,solved
+bfs-total,ms-train-0263,yes,0.005,15,174,1492,2,solved
+bfs-total,ms-train-0264,yes,0.010,17,355,3257,2,solved
+bfs-total,ms-train-0265,yes,0.001,13,70,689,2,solved
+bfs-total,ms-train-0266,yes,0.005,12,37,390,2,solved
+bfs-total,ms-train-0267,no,1.706,0,36086,300001,14,open exhausted
+bfs-total,ms-train-0268,yes,0.503,19,10789,91346,2,solved
+bfs-total,ms-train-0269,yes,0.011,16,228,2092,2,solved
+bfs-total,ms-train-0270,yes,0.001,13,119,1146,2,solved
+bfs-total,ms-train-0271,yes,0.009,10,29,281,2,solved
+bfs-total,ms-train-0272,no,1.903,0,35735,300001,13,open exhausted
+bfs-total,ms-train-0273,no,1.808,0,35667,300001,12,open exhausted
+bfs-total,ms-train-0274,no,1.814,0,35869,300001,13,open exhausted
+bfs-total,ms-train-0275,yes,0.001,13,60,558,2,solved
+bfs-total,ms-train-0276,yes,0.000,9,26,235,2,solved
+bfs-total,ms-train-0277,no,1.653,0,36123,300001,12,open exhausted
+bfs-total,ms-train-0278,yes,0.084,24,2715,22683,2,solved
+bfs-total,ms-train-0279,yes,0.149,26,3984,33353,2,solved
+bfs-total,ms-train-0280,yes,0.000,10,45,418,2,solved
+bfs-total,ms-train-0281,yes,0.000,11,28,261,2,solved
+bfs-total,ms-train-0282,yes,0.033,20,833,7756,2,solved
+bfs-total,ms-train-0283,yes,0.244,25,5668,49103,2,solved
+bfs-total,ms-train-0284,yes,0.022,17,663,5965,2,solved
+bfs-total,ms-train-0285,yes,0.001,11,112,857,2,solved
+bfs-total,ms-train-0286,yes,0.000,13,34,338,2,solved
+bfs-total,ms-train-0287,yes,0.000,12,29,274,2,solved
+bfs-total,ms-train-0288,no,1.439,0,35904,300001,10,open exhausted
+bfs-total,ms-train-0289,yes,0.000,7,22,202,2,solved
+bfs-total,ms-train-0290,no,1.688,0,36086,300001,11,open exhausted
+bfs-total,ms-train-0291,no,1.611,0,35880,300001,11,open exhausted
+bfs-total,ms-train-0292,yes,0.000,7,15,156,2,solved
+bfs-total,ms-train-0293,yes,0.278,20,6962,59870,2,solved
+bfs-total,ms-train-0294,yes,0.022,21,842,7740,2,solved
+bfs-total,ms-train-0295,yes,0.001,13,104,1003,2,solved
+bfs-total,ms-train-0296,yes,0.000,11,36,350,2,solved
+bfs-total,ms-train-0297,no,1.920,0,36289,300001,11,open exhausted
+bfs-total,ms-train-0298,yes,0.001,11,69,642,2,solved
+bfs-total,ms-train-0299,yes,0.001,13,73,594,2,solved
+bfs-total,ms-train-0300,yes,1.611,24,32193,269186,2,solved
+bfs-total,ms-train-0301,no,1.997,0,36873,300001,11,open exhausted
+bfs-total,ms-train-0302,yes,0.001,13,116,928,2,solved
+bfs-total,ms-train-0303,no,1.994,0,36346,300001,13,open exhausted
+bfs-total,ms-train-0304,yes,0.369,20,8179,70167,2,solved
+bfs-total,ms-train-0305,yes,0.090,16,2260,19651,2,solved
+bfs-total,ms-train-0306,yes,0.199,18,4740,40702,2,solved
+bfs-total,ms-train-0307,yes,0.003,17,108,1054,2,solved
+bfs-total,ms-train-0308,no,1.964,0,35769,300001,9,open exhausted
+bfs-total,ms-train-0309,yes,0.063,19,1579,14073,2,solved
+bfs-total,ms-train-0310,yes,0.011,11,423,3911,2,solved
+bfs-total,ms-train-0311,yes,0.013,12,272,2676,2,solved
+bfs-total,ms-train-0312,yes,0.002,13,220,2199,2,solved
+bfs-total,ms-train-0313,yes,0.008,13,121,1267,2,solved
+bfs-total,ms-train-0314,yes,0.001,12,76,818,2,solved
+bfs-total,ms-train-0315,yes,0.000,11,15,176,2,solved
+bfs-total,ms-train-0316,yes,0.000,12,16,188,2,solved
+bfs-total,ms-train-0317,yes,0.000,13,59,609,2,solved
+bfs-total,ms-train-0318,yes,0.001,13,92,909,2,solved
+bfs-total,ms-train-0319,no,1.696,0,36218,300001,10,open exhausted
+bfs-total,ms-train-0320,yes,1.554,29,33897,277009,2,solved
+bfs-total,ms-train-0321,yes,0.001,12,85,868,2,solved
+bfs-total,ms-train-0322,yes,0.047,18,1506,13367,2,solved
+bfs-total,ms-train-0323,no,1.525,0,35742,300001,10,open exhausted
+bfs-total,ms-train-0324,no,1.849,0,35967,300001,13,open exhausted
+bfs-total,ms-train-0325,yes,0.008,14,76,741,2,solved
+bfs-total,ms-train-0326,no,1.915,0,35740,300001,12,open exhausted
+bfs-total,ms-train-0327,yes,0.011,17,387,3612,2,solved
+bfs-total,ms-train-0328,yes,0.000,11,43,433,2,solved
+bfs-total,ms-train-0329,yes,0.001,15,97,896,2,solved
+bfs-total,ms-train-0330,yes,0.074,19,2154,18707,2,solved
+bfs-total,ms-train-0331,yes,1.633,21,32476,271847,2,solved
+bfs-total,ms-train-0332,yes,0.001,13,65,671,2,solved
+bfs-total,ms-train-0333,yes,0.009,13,78,653,2,solved
+bfs-total,ms-train-0334,yes,0.001,14,132,1240,2,solved
+bfs-total,ms-train-0335,yes,0.001,11,90,817,2,solved
+bfs-total,ms-train-0336,no,1.925,0,36093,300001,12,open exhausted
+bfs-total,ms-train-0337,yes,0.143,25,3518,29437,2,solved
+bfs-total,ms-train-0338,yes,0.189,26,4505,37998,2,solved
+bfs-total,ms-train-0339,no,1.888,0,35699,300001,10,open exhausted
+bfs-total,ms-train-0340,yes,0.010,15,111,1008,2,solved
+bfs-total,ms-train-0341,yes,0.001,13,75,702,2,solved
+bfs-total,ms-train-0342,no,1.904,0,35929,300001,11,open exhausted
+bfs-total,ms-train-0343,yes,0.003,15,127,1194,2,solved
+bfs-total,ms-train-0344,no,1.903,0,37105,300001,13,open exhausted
+bfs-total,ms-train-0345,yes,0.000,11,31,341,2,solved
+bfs-total,ms-train-0346,yes,0.035,19,943,8432,2,solved
+bfs-total,ms-train-0347,no,1.831,0,35690,300001,12,open exhausted
+bfs-total,ms-train-0348,yes,0.097,21,2633,22838,2,solved
+bfs-total,ms-train-0349,yes,0.000,13,56,561,2,solved
+bfs-total,ms-train-0350,no,1.842,0,35429,300001,12,open exhausted
+bfs-total,ms-train-0351,yes,1.481,22,32090,269905,2,solved
+bfs-total,ms-train-0352,yes,0.023,17,624,5899,2,solved
+bfs-total,ms-train-0353,no,2.016,0,35927,300001,10,open exhausted
+bfs-total,ms-train-0354,no,2.014,0,35775,300001,12,open exhausted
+bfs-total,ms-train-0355,yes,0.001,13,77,724,2,solved
+bfs-total,ms-train-0356,yes,0.003,15,120,1158,2,solved
+bfs-total,ms-train-0357,yes,0.001,14,87,834,2,solved
+bfs-total,ms-train-0358,yes,0.013,15,263,2460,2,solved
+bfs-total,ms-train-0359,no,1.968,0,35720,300001,10,open exhausted
+bfs-total,ms-train-0360,no,2.042,0,35737,300001,12,open exhausted
+bfs-total,ms-train-0361,no,1.916,0,35711,300001,12,open exhausted
+bfs-total,ms-train-0362,no,2.013,0,34816,289003,13,time
+bfs-total,ms-train-0363,yes,0.001,13,109,1098,2,solved
+bfs-total,ms-train-0364,no,2.073,0,32768,274795,14,time
+bfs-total,ms-train-0365,yes,0.002,15,204,1969,2,solved
+bfs-total,ms-train-0366,yes,0.116,15,2385,20812,2,solved
+bfs-total,ms-train-0367,yes,0.014,15,130,1304,2,solved
+bfs-total,ms-train-0368,yes,0.000,10,36,381,2,solved
+bfs-total,ms-train-0369,yes,1.014,22,16330,131491,2,solved
+bfs-total,ms-train-0370,yes,0.029,17,753,6696,2,solved
+bfs-total,ms-train-0371,no,2.012,0,30720,258066,12,time
+bfs-total,ms-train-0372,yes,0.000,13,37,387,2,solved
+bfs-total,ms-train-0373,yes,0.000,11,53,548,2,solved
+bfs-total,ms-train-0374,yes,0.045,18,1013,8847,2,solved
+bfs-total,ms-train-0375,yes,0.001,14,151,1456,2,solved
+bfs-total,ms-train-0376,no,2.090,0,32768,275548,2,time
+bfs-total,ms-train-0377,yes,0.001,11,60,498,2,solved
+bfs-total,ms-train-0378,yes,0.000,12,42,426,2,solved
+bfs-total,ms-train-0379,yes,0.000,12,40,358,2,solved
+bfs-total,ms-train-0380,yes,0.011,8,16,170,2,solved
+bfs-total,ms-train-0381,yes,0.000,13,48,491,2,solved
+bfs-total,ms-train-0382,yes,0.000,10,31,282,2,solved
+bfs-total,ms-train-0383,yes,0.000,11,43,405,2,solved
+bfs-total,ms-train-0384,no,2.081,0,32768,253330,10,time
+bfs-total,ms-train-0385,yes,0.000,9,23,241,2,solved
+bfs-total,ms-train-0386,yes,0.000,10,32,335,2,solved
+bfs-total,ms-train-0387,yes,0.000,9,28,272,2,solved
+bfs-total,ms-train-0388,yes,1.186,24,19223,160061,2,solved
+bfs-total,ms-train-0389,yes,0.000,7,15,157,2,solved
+bfs-total,ms-train-0390,no,2.080,0,32768,272790,11,time
+bfs-total,ms-train-0391,no,2.045,0,32768,273605,11,time
+bfs-total,ms-train-0392,yes,0.000,10,17,192,2,solved
+bfs-total,ms-train-0393,yes,0.000,9,29,284,2,solved
+bfs-total,ms-train-0394,yes,0.008,14,84,835,2,solved
+bfs-total,ms-train-0395,yes,0.000,12,49,465,2,solved
+bfs-total,ms-train-0396,yes,0.001,14,118,1130,2,solved
+bfs-total,ms-train-0397,yes,0.000,11,41,434,2,solved
+bfs-total,ms-train-0398,yes,0.000,10,22,252,2,solved
+bfs-total,ms-train-0399,yes,0.000,10,60,607,2,solved
+bfs-total,ms-train-0400,yes,0.014,11,65,582,2,solved
+bfs-total,ms-train-0401,yes,0.089,23,1825,16061,2,solved
+bfs-total,ms-train-0402,yes,0.375,25,6679,55797,2,solved
+bfs-total,ms-train-0403,yes,0.000,11,47,470,2,solved
+bfs-total,ms-train-0404,yes,0.001,15,72,730,2,solved
+bfs-total,ms-train-0405,no,2.121,0,34816,289374,13,time
+bfs-total,ms-train-0406,yes,0.158,18,3128,26947,2,solved
+bfs-total,ms-train-0407,no,2.075,0,32768,272322,11,time
+bfs-total,ms-train-0408,yes,0.001,13,68,673,2,solved
+bfs-total,ms-train-0409,no,2.064,0,30720,259110,10,time
+bfs-total,ms-train-0410,yes,0.013,18,197,1459,2,solved
+bfs-total,ms-train-0411,yes,0.013,15,262,2482,2,solved
+bfs-total,ms-train-0412,yes,0.106,19,2236,19465,2,solved
+bfs-total,ms-train-0413,yes,0.000,11,44,396,2,solved
+bfs-total,ms-train-0414,yes,0.000,11,44,416,2,solved
+bfs-total,ms-train-0415,no,2.042,0,30720,249163,11,time
+bfs-total,ms-train-0416,yes,0.002,15,184,1650,2,solved
+bfs-total,ms-train-0417,no,2.088,0,32768,271960,13,time
+bfs-total,ms-train-0418,yes,0.089,14,1813,16038,2,solved
+bfs-total,ms-train-0419,yes,0.074,16,1473,13582,2,solved
+bfs-total,ms-train-0420,yes,0.017,16,604,5902,2,solved
+bfs-total,ms-train-0421,yes,0.003,14,332,3290,2,solved
+bfs-total,ms-train-0422,yes,0.086,12,1424,12860,2,solved
+bfs-total,ms-train-0423,yes,0.001,12,90,693,2,solved
+bfs-total,ms-train-0424,yes,0.000,15,62,481,2,solved

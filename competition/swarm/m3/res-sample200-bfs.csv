@@ -1,0 +1,201 @@
+method,id,solved,seconds,path_length,expanded,generated,min_total,reason
+bfs-total,ac-00130,no,2.107,0,34816,267011,17,time
+bfs-total,ac-00134,no,2.044,0,34816,273218,21,time
+bfs-total,ac-00143,no,2.129,0,34816,278432,15,time
+bfs-total,ac-00172,no,2.060,0,32768,272987,13,time
+bfs-total,ac-00242,no,2.037,0,32768,257020,17,time
+bfs-total,ac-00250,no,2.100,0,34816,273213,19,time
+bfs-total,ac-00290,no,2.007,0,37483,300001,16,node cap
+bfs-total,ac-00303,no,2.108,0,34816,281077,22,time
+bfs-total,ac-00307,no,2.086,0,34816,276264,32,time
+bfs-total,ac-00335,no,2.099,0,34816,271699,32,time
+bfs-total,ac-00347,no,2.030,0,32768,271974,27,time
+bfs-total,ac-00357,no,2.109,0,34816,281630,20,time
+bfs-total,ac-00410,no,2.124,0,36864,286253,26,time
+bfs-total,ac-00422,no,2.127,0,34816,285475,15,time
+bfs-total,ac-00497,no,2.080,0,34816,276364,22,time
+bfs-total,ac-00564,no,2.070,0,34816,278899,19,time
+bfs-total,ac-00571,no,2.074,0,34816,279773,29,time
+bfs-total,ac-00578,no,2.080,0,34816,277939,23,time
+bfs-total,ac-00659,no,2.071,0,34816,278535,27,time
+bfs-total,ac-00737,no,2.095,0,34816,287590,19,time
+bfs-total,ac-00754,no,2.041,0,32768,271917,15,time
+bfs-total,ac-00755,no,2.025,0,34816,276410,27,time
+bfs-total,ac-00756,no,2.105,0,34816,265249,17,time
+bfs-total,ac-00846,no,2.105,0,34816,288861,19,time
+bfs-total,ac-01141,no,2.077,0,36224,300001,18,node cap
+bfs-total,ac-01297,no,1.993,0,36318,300001,15,node cap
+bfs-total,ac-01298,no,2.140,0,37736,300001,21,node cap
+bfs-total,ac-01304,no,1.977,0,36571,300001,15,node cap
+bfs-total,ac-01319,no,2.016,0,38122,300001,17,node cap
+bfs-total,ac-01345,no,2.028,0,37024,300001,15,node cap
+bfs-total,ac-01422,no,1.993,0,35722,300001,25,node cap
+bfs-total,ac-01424,no,1.940,0,37724,300001,26,node cap
+bfs-total,ac-01483,no,2.026,0,37064,300001,22,node cap
+bfs-total,ac-01563,no,2.101,0,30720,244287,14,time
+bfs-total,ac-01590,no,2.079,0,32768,278295,19,time
+bfs-total,ac-01600,no,2.310,0,36809,300001,19,node cap
+bfs-total,ac-01763,no,2.048,0,36864,285494,30,time
+bfs-total,ac-01821,no,2.156,0,36363,300001,27,node cap
+bfs-total,ac-01882,no,2.107,0,38203,300001,28,node cap
+bfs-total,ac-01962,no,2.035,0,36864,288200,16,time
+bfs-total,ac-01963,no,2.146,0,37496,300001,16,node cap
+bfs-total,ac-02002,no,2.079,0,36864,277233,15,time
+bfs-total,ac-02027,no,2.047,0,32768,265883,19,time
+bfs-total,ac-02059,no,2.077,0,32768,266073,17,time
+bfs-total,ac-02117,no,2.044,0,34816,272260,33,time
+bfs-total,ac-02138,no,2.103,0,36870,300001,21,node cap
+bfs-total,ac-02139,no,2.083,0,30720,258596,21,time
+bfs-total,ac-02210,no,2.057,0,34816,270607,15,time
+bfs-total,ac-02381,no,2.083,0,34816,276725,15,time
+bfs-total,ac-02456,no,2.180,0,37294,300001,17,node cap
+bfs-total,ac-02697,no,2.014,0,36864,299041,19,time
+bfs-total,ac-02715,no,2.157,0,37771,300001,31,node cap
+bfs-total,ac-02887,no,2.126,0,37192,300001,31,node cap
+bfs-total,ac-02924,no,2.104,0,38063,300001,33,node cap
+bfs-total,ac-03031,no,2.015,0,36864,297837,23,time
+bfs-total,ac-03033,no,2.089,0,37297,300001,19,node cap
+bfs-total,ac-03038,no,2.138,0,37119,300001,25,node cap
+bfs-total,ac-03105,no,2.090,0,37691,300001,31,node cap
+bfs-total,ac-03117,no,2.121,0,36351,300001,19,node cap
+bfs-total,ac-03203,no,2.098,0,38912,295636,15,time
+bfs-total,ac-03205,no,2.081,0,32768,268101,13,time
+bfs-total,ac-03214,no,2.051,0,35893,300001,25,node cap
+bfs-total,ac-03252,no,2.020,0,37318,300001,17,node cap
+bfs-total,ac-03338,no,2.019,0,37365,300001,17,node cap
+bfs-total,ac-03366,no,2.082,0,37325,300001,15,node cap
+bfs-total,ac-03377,no,2.276,0,36660,300001,17,node cap
+bfs-total,ac-03407,no,1.985,0,35945,300001,19,node cap
+bfs-total,ac-03447,no,2.018,0,38912,298127,19,time
+bfs-total,ac-03468,no,2.118,0,34816,287968,15,time
+bfs-total,ac-03530,no,2.086,0,36864,293229,16,time
+bfs-total,ac-03559,no,2.006,0,36864,290948,23,time
+bfs-total,ac-03656,no,2.171,0,37834,300001,19,node cap
+bfs-total,ac-03700,no,2.193,0,36245,300001,15,node cap
+bfs-total,ac-03743,no,2.102,0,37272,300001,21,node cap
+bfs-total,ac-03810,no,2.111,0,36661,300001,22,node cap
+bfs-total,ac-03817,no,2.136,0,35718,300001,15,node cap
+bfs-total,ac-03836,no,2.017,0,34816,277822,16,time
+bfs-total,ac-03841,no,2.169,0,37626,300001,19,node cap
+bfs-total,ac-03873,no,1.974,0,36959,300001,19,node cap
+bfs-total,ac-03892,no,2.132,0,37333,300001,27,node cap
+bfs-total,ac-03906,no,2.093,0,37199,300001,21,node cap
+bfs-total,ac-03938,no,2.156,0,36847,300001,15,node cap
+bfs-total,ac-03943,no,2.137,0,38151,300001,15,node cap
+bfs-total,ac-03981,no,2.096,0,38661,300001,29,node cap
+bfs-total,ac-04009,no,2.162,0,36836,300001,19,node cap
+bfs-total,ac-04024,no,2.085,0,37904,300001,21,node cap
+bfs-total,ac-04025,no,2.089,0,36842,300001,25,node cap
+bfs-total,ac-04188,no,2.029,0,37601,300001,27,node cap
+bfs-total,ac-04248,no,2.102,0,37562,300001,18,node cap
+bfs-total,ac-04251,no,1.981,0,36299,300001,16,node cap
+bfs-total,ac-04281,no,2.034,0,34816,281820,22,time
+bfs-total,ac-04306,no,2.082,0,34816,282881,19,time
+bfs-total,ac-04478,no,2.040,0,32768,267792,20,time
+bfs-total,ac-04510,no,2.109,0,34816,279248,26,time
+bfs-total,ac-04526,no,2.044,0,32768,264373,16,time
+bfs-total,ac-04550,no,2.124,0,37693,300001,21,node cap
+bfs-total,ac-04607,no,2.040,0,36751,300001,20,node cap
+bfs-total,ac-04700,no,2.099,0,37023,300001,17,node cap
+bfs-total,ac-04704,no,2.034,0,38912,293443,17,time
+bfs-total,ac-04833,no,2.080,0,36023,300001,17,node cap
+bfs-total,ac-04874,no,2.073,0,36189,300001,23,node cap
+bfs-total,ac-04903,no,2.049,0,37764,300001,19,node cap
+bfs-total,ac-04932,no,2.205,0,36816,300001,14,node cap
+bfs-total,ac-04942,no,2.122,0,36696,300001,20,node cap
+bfs-total,ac-05012,no,2.060,0,37413,300001,32,node cap
+bfs-total,ac-05097,no,2.110,0,38118,300001,21,node cap
+bfs-total,ac-05098,no,2.056,0,38912,265192,15,time
+bfs-total,ac-05171,no,2.063,0,35499,300001,16,node cap
+bfs-total,ac-05283,no,2.165,0,36028,300001,15,node cap
+bfs-total,ac-05313,no,2.209,0,38906,300001,19,node cap
+bfs-total,ac-05422,no,2.117,0,37235,300001,22,node cap
+bfs-total,ac-05525,no,2.030,0,35841,300001,15,node cap
+bfs-total,ac-05612,no,1.919,0,35262,300001,19,node cap
+bfs-total,ac-05623,no,2.082,0,37611,300001,23,node cap
+bfs-total,ac-05638,no,1.982,0,36757,300001,15,node cap
+bfs-total,ac-05677,no,2.074,0,36974,300001,18,node cap
+bfs-total,ac-05688,no,2.091,0,37885,300001,15,node cap
+bfs-total,ac-05834,no,1.969,0,35968,300001,15,node cap
+bfs-total,ac-05845,no,1.988,0,38800,300001,26,node cap
+bfs-total,ac-05922,no,1.983,0,36415,300001,18,node cap
+bfs-total,ac-05925,no,2.127,0,37278,300001,29,node cap
+bfs-total,ac-05956,no,2.028,0,36727,300001,21,node cap
+bfs-total,ac-05969,no,2.165,0,39971,300001,23,node cap
+bfs-total,ac-05999,no,2.044,0,37683,300001,21,node cap
+bfs-total,ac-06012,no,1.974,0,36918,300001,31,node cap
+bfs-total,ac-06066,no,1.966,0,36251,300001,16,node cap
+bfs-total,ac-06071,no,2.031,0,38912,297070,17,time
+bfs-total,ac-06111,no,2.045,0,38827,300001,31,node cap
+bfs-total,ac-06182,no,1.989,0,36781,300001,18,node cap
+bfs-total,ac-06193,no,2.012,0,36305,300001,16,node cap
+bfs-total,ac-06204,no,2.060,0,37289,300001,15,node cap
+bfs-total,ac-06254,no,2.062,0,37836,300001,19,node cap
+bfs-total,ac-06572,no,2.024,0,36121,300001,15,node cap
+bfs-total,ac-06596,no,2.013,0,37645,300001,20,node cap
+bfs-total,ac-06599,no,2.065,0,38528,300001,27,node cap
+bfs-total,ac-06679,no,1.969,0,36861,300001,18,node cap
+bfs-total,ac-06708,no,1.950,0,36172,300001,17,node cap
+bfs-total,ac-06757,no,2.077,0,37680,300001,15,node cap
+bfs-total,ac-06774,no,2.114,0,39307,300001,19,node cap
+bfs-total,ac-06945,no,1.991,0,35030,300001,13,node cap
+bfs-total,ac-06982,no,1.987,0,36425,300001,13,node cap
+bfs-total,ac-07037,no,1.952,0,38145,300001,28,node cap
+bfs-total,ac-07050,no,1.896,0,38342,300001,25,node cap
+bfs-total,ac-07115,no,1.879,0,36399,300001,16,node cap
+bfs-total,ac-07134,no,1.892,0,35873,300001,15,node cap
+bfs-total,ac-07271,no,1.892,0,37108,300001,19,node cap
+bfs-total,ac-07274,no,1.910,0,36780,300001,17,node cap
+bfs-total,ac-07307,no,1.910,0,36599,300001,17,node cap
+bfs-total,ac-07342,no,1.961,0,37623,300001,16,node cap
+bfs-total,ac-07355,no,1.843,0,35996,300001,16,node cap
+bfs-total,ac-07414,no,1.896,0,37612,300001,21,node cap
+bfs-total,ac-07543,no,2.009,0,37837,300001,15,node cap
+bfs-total,ac-07599,no,1.894,0,35919,300001,23,node cap
+bfs-total,ac-07664,no,1.922,0,37589,300001,21,node cap
+bfs-total,ac-07745,no,1.899,0,37862,300001,17,node cap
+bfs-total,ac-07781,no,1.910,0,36442,300001,15,node cap
+bfs-total,ac-07830,no,1.834,0,36067,300001,16,node cap
+bfs-total,ac-07926,no,1.824,0,37114,300001,18,node cap
+bfs-total,ac-07930,no,1.883,0,37441,300001,14,node cap
+bfs-total,ac-08017,no,1.906,0,38729,300001,24,node cap
+bfs-total,ac-08083,no,1.913,0,37228,300001,19,node cap
+bfs-total,ac-08289,no,1.899,0,37349,300001,20,node cap
+bfs-total,ac-08336,no,1.897,0,36818,300001,18,node cap
+bfs-total,ac-08347,no,2.003,0,37829,300001,17,node cap
+bfs-total,ac-08506,no,1.859,0,37373,300001,15,node cap
+bfs-total,ac-08525,no,1.651,0,37081,300001,24,node cap
+bfs-total,ac-08534,no,1.863,0,37137,300001,19,node cap
+bfs-total,ac-08595,no,1.747,0,37611,300001,21,node cap
+bfs-total,ac-08640,no,1.702,0,38086,300001,22,node cap
+bfs-total,ac-08643,no,1.868,0,37361,300001,25,node cap
+bfs-total,ac-08684,no,1.833,0,36378,300001,15,node cap
+bfs-total,ac-08747,no,1.476,0,37014,300001,23,node cap
+bfs-total,ac-08775,no,1.531,0,36264,300001,15,node cap
+bfs-total,ac-08778,no,1.638,0,35938,300001,17,node cap
+bfs-total,ac-08873,no,1.913,0,38420,300001,28,node cap
+bfs-total,ac-08939,no,1.885,0,37797,300001,22,node cap
+bfs-total,ac-08943,no,1.633,0,38529,300001,29,node cap
+bfs-total,ac-08961,no,1.837,0,42036,300001,17,node cap
+bfs-total,ac-09047,no,1.654,0,36807,300001,25,node cap
+bfs-total,ac-09081,no,1.854,0,36446,300001,17,node cap
+bfs-total,ac-09274,no,1.934,0,37053,300001,31,node cap
+bfs-total,ac-09337,no,1.724,0,38356,300001,17,node cap
+bfs-total,ac-09374,no,1.498,0,36587,300001,16,node cap
+bfs-total,ac-09383,no,1.760,0,37272,300001,15,node cap
+bfs-total,ac-09410,no,1.809,0,37129,300001,25,node cap
+bfs-total,ac-09458,no,1.899,0,37335,300001,22,node cap
+bfs-total,ac-09466,no,2.017,0,36883,300001,19,node cap
+bfs-total,ac-09568,no,2.092,0,39401,300001,23,node cap
+bfs-total,ac-09614,no,2.132,0,39509,300001,19,node cap
+bfs-total,ac-09677,no,1.928,0,35897,300001,21,node cap
+bfs-total,ac-09729,no,1.929,0,37762,300001,18,node cap
+bfs-total,ac-09766,no,1.910,0,36463,300001,21,node cap
+bfs-total,ac-09832,no,1.829,0,35598,300001,19,node cap
+bfs-total,ac-09894,no,1.894,0,37318,300001,24,node cap
+bfs-total,ac-09956,no,1.792,0,35424,300001,15,node cap
+bfs-total,ac-09968,no,2.024,0,38014,300001,16,node cap
+bfs-total,ac-09980,no,1.965,0,35919,300001,15,node cap
+bfs-total,ac-10033,no,1.864,0,36946,300001,15,node cap
+bfs-total,ac-10092,no,1.996,0,37998,300001,16,node cap
+bfs-total,ac-10101,no,1.897,0,35924,300001,15,node cap

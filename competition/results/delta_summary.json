@@ -1,0 +1,17 @@
+{
+ "stats": {
+  "ac_first": 0,
+  "ac_beats": 0,
+  "ac_ties": 90,
+  "ac_worse": 6140,
+  "st_first": 0,
+  "st_beats": 0,
+  "st_ties": 84,
+  "st_worse": 6146
+ },
+ "points_ac": 0,
+ "points_stable": 0,
+ "ac_lines": 0,
+ "stable_lines": 0,
+ "receipts": []
+}

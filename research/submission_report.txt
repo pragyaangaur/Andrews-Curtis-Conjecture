@@ -1,0 +1,7 @@
+F7 complete. Files in directions/qdouble-star/: qdouble-star.md, the engine qstar.py, checkers check_qstar.py and gap_replay.py, 69 certificates, logs, tables.
+
+(1) Barmak's pair is Q**-equivalent: Barmak's published version (AGT 25 (2025) 345-355, p.347) credits Fernandez, Trans. AMS 377 (2024) 2495-2523, Example 3.4; the 2018 v1 said the status was unknown, and "unrefereed" should be dropped. (2) The smallest Q**-but-not-Q* pair is <x|x> vs <x,y|x,y>, one prolongation, certificate checked. (3) Every pair of balanced trivial-group presentations of total relator length at most 12 is settled by the round-1 census and c14, so the smallest open pairs sit at length 13: 14 resisters and 6 AK(3)-class members. (4) 68 of the 164 c14 resisters are Q*-equivalent to the standard presentation, 26 to 55 moves, rank 2 throughout. c14's twelve-move system lacks Nielsen moves; without them the same search solves 0 of the 68 at 20000 expansions each, while it solves 20 of 20 known AC-trivial length-13 cases within 38 expansions. All 164 present the trivial group (GAP). The other 96 resist 50000 expansions, the 6 length-13 ones 200000. AK(3), Metzler's and Barmak's pairs are bounded negatives with stated caps.
+
+Checks: crosscheck_c14.py (53866 certificates, 0 failures), check_qstar.py and gap_replay.py out/*.cert (69 of 69), winding_check.py.
+
+Unverified: no explicit Q** certificate for Barmak's or Metzler's pair; c14 completeness quoted, not rerun; no proof the 96 open resisters are not Q**-trivial.

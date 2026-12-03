@@ -1,0 +1,22 @@
+{
+ "ac": {
+  "unsolved_by_all": 0,
+  "beats": 0,
+  "ties": 87,
+  "loses": 6143,
+  "points": 0.0,
+  "tie_point_fraction": 2.002290820692905,
+  "beat_ids": [],
+  "unsolved_ids": []
+ },
+ "stable": {
+  "unsolved_by_all": 0,
+  "beats": 0,
+  "ties": 81,
+  "loses": 6149,
+  "points": 0.0,
+  "tie_point_fraction": 2.0203806012315857,
+  "beat_ids": [],
+  "unsolved_ids": []
+ }
+}

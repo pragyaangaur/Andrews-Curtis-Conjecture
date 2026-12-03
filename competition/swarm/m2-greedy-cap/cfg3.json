@@ -1,0 +1,7 @@
+[
+ {"name": "kick20_blend41", "params": {"kick": 20, "tie": "blend", "wtot": 4, "wab": 1}},
+ {"name": "kick20_blend21", "params": {"kick": 20, "tie": "blend", "wtot": 2, "wab": 1}},
+ {"name": "kick20_blend81", "params": {"kick": 20, "tie": "blend", "wtot": 8, "wab": 1}},
+ {"name": "kick20_blend11", "params": {"kick": 20, "tie": "blend", "wtot": 1, "wab": 1}},
+ {"name": "kick20_blend12", "params": {"kick": 20, "tie": "blend", "wtot": 1, "wab": 2}}
+]

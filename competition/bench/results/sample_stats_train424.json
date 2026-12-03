@@ -1,0 +1,43 @@
+{
+ "sample": ".ultramath/smw10xhmu/m1/bench/train424.txt",
+ "population": "data/train.in",
+ "n_sample": 424,
+ "n_pool": 424,
+ "missing_from_data": [],
+ "mean_pool": 14.618,
+ "mean_sample": 14.618,
+ "quantiles_pool": {
+  "q0": 7,
+  "q0.1": 12,
+  "q0.25": 13,
+  "q0.5": 14,
+  "q0.75": 16,
+  "q0.9": 19,
+  "q1": 25
+ },
+ "quantiles_sample": {
+  "q0": 7,
+  "q0.1": 12,
+  "q0.25": 13,
+  "q0.5": 14,
+  "q0.75": 16,
+  "q0.9": 19,
+  "q1": 25
+ },
+ "ks_statistic": 0.0,
+ "ks_pvalue": 1.0,
+ "bins_pool": {
+  "10-14": 234,
+  "15-19": 148,
+  "20-24": 32,
+  "25-29": 2,
+  "5-9": 8
+ },
+ "bins_sample": {
+  "10-14": 234,
+  "15-19": 148,
+  "20-24": 32,
+  "25-29": 2,
+  "5-9": 8
+ }
+}

@@ -1,0 +1,4 @@
+EXHAUSTED cap 28 slack 8 states 252815 depth 22
+       56.50 real       269.20 user         1.44 sys
+EXHAUSTED cap 30 slack 8 states 1711586 depth 31
+      546.42 real      2030.71 user        12.39 sys

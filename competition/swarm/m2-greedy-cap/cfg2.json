@@ -1,0 +1,10 @@
+[
+ {"name": "kick12", "params": {"kick": 12}},
+ {"name": "kick16", "params": {"kick": 16}},
+ {"name": "kick24", "params": {"kick": 24}},
+ {"name": "kick32", "params": {"kick": 32}},
+ {"name": "kick20_cap12", "params": {"kick": 20, "cap0": 12}},
+ {"name": "kick20_slack4", "params": {"kick": 20, "slack": 4}},
+ {"name": "kick20_pat2", "params": {"kick": 20, "patience": 2}},
+ {"name": "kick20_grow4", "params": {"kick": 20, "grow_every": 4}}
+]

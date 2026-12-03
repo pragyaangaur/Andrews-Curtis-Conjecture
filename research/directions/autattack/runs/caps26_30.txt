@@ -1,0 +1,21 @@
+== AAAABaB,ABBBAbb cap 26
+EXHAUSTED cap 26 states 37898 depth 18
+        7.33 real        64.65 user         0.32 sys
+== AAABaaB,ABBBabb cap 26
+PATH aaabAAb,abbbABB aaabAAB,aaabABBabb aaabbaBBAb,aaabaabAABBAb aabaaBAbbAB,aabaBAbbABB aabaBAAb,aabaaBAbbAB aabAbAB,aaaBBABAb aabbAB,aaaBAbABBAb aaabaBAAbAB,aaabABBAbAB aabAbaBAb,abbbABaBBAb aabAbabAb,abbbabAbaBAb aabaBAAb,aabbaBabb aabbAB,aaabbaBABAb aabbAAB,ababABB
+EXHAUSTED cap 26 states 344194 depth 59
+       62.27 real       568.31 user         2.77 sys
+== AAABaab,ABBBabb cap 26
+PATH aaabAAB,abbbABB aaabAAB,aabbbaBAAB aaabAAB,aabbABaBAAB aabaBAAB,aabABAbbABB aabaBAAB,aabAABAbbAB aabaBAB,aaaBBaBab aabaBB,aaaBabABBab aaabaBAbbaB,aaabaBAAbAB aabAbabAB,abAbbaBABBB aabABabAB,abbbAbaBBAB aaabABabbAB,aaabABabABab aabABAb,abAbbABabAB aabABAb,aaBABAbaBB aabaaBB,abbaBAB
+EXHAUSTED cap 26 states 230309 depth 63
+       42.73 real       365.81 user         1.78 sys
+== AAAABBB,ABABBAb cap 26
+PATH aaaabbb,ababbaB aabaBAB,abAbaBB aabABAb,abAbaBB
+PATH aaaabbb,ababbaB aabaBB,aabbABBAbAB aabaBAB,aaaBAbAB aabAb,abbbbbaBB
+== AAAABaB,ABBBAbb cap 28
+EXHAUSTED cap 28 states 252820 depth 22
+      109.11 real       480.63 user         2.92 sys
+== AAABaaB,ABBBabb cap 28
+PATH aaabAAb,abbbABB aaabAAB,aabbaBBAAb aaabAAB,aabbAbaBAAB aabaBAAb,aabaBAbbABB aabbAB,aabaabAbABBAbaB aabbAB,aabbaBAbABBAbaB aabbAB,aaaBAbABBAb aaabaBAAbAB,aaabABBAbAB aabAbaBAb,abbbABaBBAb aabAbabAb,abbbabAbaBAb aabaBAAb,aabbaBabb aabbAB,aaabABAbb aabbAAB,ababABB
+EXHAUSTED cap 28 states 2148459 depth 81
+     1139.83 real      3916.50 user        22.26 sys
